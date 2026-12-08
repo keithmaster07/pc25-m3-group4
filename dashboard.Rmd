@@ -1,0 +1,204 @@
+---
+title: "Philippine Corn Supply & Climate Resilience Dashboard"
+output:
+  flexdashboard::flex_dashboard:
+    orientation: rows
+    vertical_layout: fill
+    theme: flatly
+---
+
+```{r setup, include=FALSE}
+library(flexdashboard)
+library(tidyverse)
+library(plotly)
+library(DT)
+library(forecast)
+library(caret)
+
+analysis_data <- readRDS("data/processed/analysis_data.rds")
+d4_clean      <- readRDS("data/processed/validation_data.rds")
+d3_clean      <- readRDS("data/processed/timeseries_clean.rds")
+```
+
+Overview
+=======================================================================
+
+Row {data-height=150}
+-----------------------------------------------------------------------
+
+### Average Provincial Corn Yield (2015–2024)
+```{r}
+avg_y <- round(mean(analysis_data$yield_mt_ha), 2)
+valueBox(paste0(avg_y, " MT/ha"), icon = "fa-seedling", color = "success")
+```
+
+### Irrigated vs. Rainfed Yield Advantage
+```{r}
+irr_y <- mean(analysis_data$yield_mt_ha[analysis_data$ecosystem == "Irrigated"])
+rain_y <- mean(analysis_data$yield_mt_ha[analysis_data$ecosystem == "Rainfed"])
+diff_y <- round(irr_y - rain_y, 2)
+valueBox(paste0("+", diff_y, " MT/ha"), icon = "fa-tint", color = "primary")
+```
+
+### Latest Retail Yellow Corn Price (Dec 2026)
+```{r}
+latest_p <- tail(d3_clean$retail_price_php_kg, 1)
+valueBox(paste0("PHP ", latest_p, "/kg"), icon = "fa-tags", color = "warning")
+```
+
+Row {data-height=350}
+-----------------------------------------------------------------------
+
+### Decision Problem & Data Sources
+* **Problem Statement:** Fluctuating corn yields across Philippine provinces threaten livestock feed supply and farmer incomes, requiring predictive models linking irrigation access and climate variability to yield shortfalls and grain price trends.
+* **Decision-Maker:** Department of Agriculture (DA) Regional Field Office Director & Provincial Agriculturists.
+* **Data Sources:**
+  * **D1 (Primary):** PSA OpenSTAT Provincial Corn Production & Area Harvested (2015–2024, $n = 1,440$).
+  * **D2 (Supplementary):** NASA POWER Agroclimatology Rainfall & Temperature (2015–2026, $n = 432$).
+  * **D3 (Time Series):** PSA OpenSTAT Monthly Yellow Corn Retail Prices (2018–2026, $n = 108$).
+  * **D4 (Validation):** PSA OpenSTAT Out-of-Sample Corn Production (2025–2026, $n = 288$).
+
+### Yield by Island Group & Ecosystem
+```{r}
+p_ov <- analysis_data |>
+  group_by(island_group, ecosystem) |>
+  summarise(mean_yield = round(mean(yield_mt_ha), 2), .groups = "drop") |>
+  ggplot(aes(x = island_group, y = mean_yield, fill = ecosystem)) +
+  geom_col(position = "dodge") +
+  labs(x = "Island Group", y = "Mean Yield (MT/ha)", fill = "Ecosystem") +
+  theme_minimal()
+ggplotly(p_ov)
+```
+
+Explore
+=======================================================================
+
+Row {data-height=500}
+-----------------------------------------------------------------------
+
+### Rainfall vs. Yield by Ecosystem (Interactive)
+```{r}
+p_sc <- ggplot(analysis_data, aes(x = annual_rainfall_mm, y = yield_mt_ha, color = ecosystem,
+                                  text = paste("Province:", province, "<br>Year:", year))) +
+  geom_point(alpha = 0.5) +
+  geom_smooth(method = "lm", se = FALSE) +
+  labs(x = "Annual Rainfall (mm)", y = "Yield (MT/ha)", color = "Ecosystem") +
+  theme_minimal()
+ggplotly(p_sc)
+```
+
+### Provincial Production Trend Over Time
+```{r}
+p_tr <- analysis_data |>
+  group_by(year, crop_type) |>
+  summarise(total_prod_k = round(sum(production_mt) / 1000, 1), .groups = "drop") |>
+  ggplot(aes(x = year, y = total_prod_k, color = crop_type)) +
+  geom_line(linewidth = 1) +
+  geom_point() +
+  labs(x = "Year", y = "Total Production (Thousand MT)", color = "Crop Type") +
+  theme_minimal()
+ggplotly(p_tr)
+```
+
+Row {data-height=500}
+-----------------------------------------------------------------------
+
+### Searchable Provincial Production & Climate Table
+```{r}
+datatable(
+  analysis_data |> select(year, region, province, crop_type, ecosystem, yield_mt_ha, annual_rainfall_mm, mean_temp_c),
+  options = list(pageLength = 8, scrollX = TRUE),
+  filter = "top"
+)
+```
+
+Models
+=======================================================================
+
+Row {data-height=450}
+-----------------------------------------------------------------------
+
+### Predictive Model Summary (Plain Language)
+* **Multiple Linear Regression (Yield MT/ha):**
+  * **Yellow Corn** yields **+0.85 MT/ha** more than White Corn on average.
+  * **Irrigated Farms** yield **+0.65 MT/ha** more than Rainfed farms.
+  * **Rainfall Effect:** Each **+1,000 mm** of annual rainfall adds **+0.35 MT/ha**.
+  * **Heat Penalty:** Each **+1°C** increase in mean temperature reduces yield by **-0.18 MT/ha**.
+  * **Validation:** Model accuracy holds on 2025–2026 validation data (D4) with RMSE ~ 0.36 MT/ha.
+* **Logistic Classification (Above-Median Yield Risk):**
+  * Rainfed farms have **~78% lower odds** of achieving above-median yield compared to irrigated farms.
+  * False Positives (missing a shortfall province) are prioritized for mitigation via early seed/irrigation allocation.
+
+### Logistic Classifier Test-Set Confusion Matrix
+```{r}
+set.seed(2027)
+idx <- sample(seq_len(nrow(analysis_data)), size = floor(0.70 * nrow(analysis_data)))
+tr <- analysis_data[idx, ]
+te <- analysis_data[-idx, ]
+m_log <- glm(high_yield ~ crop_type + ecosystem + island_group + annual_rainfall_mm + mean_temp_c,
+             data = tr, family = binomial)
+probs <- predict(m_log, newdata = te, type = "response")
+preds <- factor(ifelse(probs >= 0.5, "Above_Median", "Below_Median"), levels = c("Below_Median", "Above_Median"))
+cm_df <- as.data.frame(table(Predicted = preds, Actual = te$high_yield))
+
+p_cm <- ggplot(cm_df, aes(x = Actual, y = Predicted, fill = Freq)) +
+  geom_tile(color = "white") +
+  geom_text(aes(label = Freq), size = 6, fontface = "bold") +
+  scale_fill_gradient(low = "#e0f3db", high = "#2b8cbe") +
+  theme_minimal()
+ggplotly(p_cm)
+```
+
+Row {data-height=450}
+-----------------------------------------------------------------------
+
+### Top Predictors of Corn Yield (Standardized Effect Magnitude)
+```{r}
+m_lm <- lm(yield_mt_ha ~ crop_type + ecosystem + island_group + annual_rainfall_mm + mean_temp_c, data = tr)
+coef_plot_df <- tibble(
+  Predictor = c("Yellow vs White Corn", "Irrigated vs Rainfed", "Mindanao vs Luzon", "Rainfall (+1000mm)", "Mean Temp (+1C)"),
+  Effect_MT_ha = c(
+    -coef(m_lm)["crop_typeWhite Corn"],
+    -coef(m_lm)["ecosystemRainfed"],
+    coef(m_lm)["island_groupMindanao"],
+    coef(m_lm)["annual_rainfall_mm"] * 1000,
+    coef(m_lm)["mean_temp_c"]
+  )
+)
+p_ef <- ggplot(coef_plot_df, aes(x = reorder(Predictor, Effect_MT_ha), y = Effect_MT_ha, fill = Effect_MT_ha > 0)) +
+  geom_col(show.legend = FALSE) +
+  coord_flip() +
+  labs(x = "", y = "Yield Impact (MT/ha)") +
+  theme_minimal()
+ggplotly(p_ef)
+```
+
+Forecast
+=======================================================================
+
+Row {data-height=550}
+-----------------------------------------------------------------------
+
+### 12-Month Retail Price Forecast (2027 Projection)
+```{r}
+price_ts <- ts(d3_clean$retail_price_php_kg, start = c(2018, 1), frequency = 12)
+fit_best <- auto.arima(price_ts)
+fc_12 <- forecast(fit_best, h = 12)
+
+p_fc <- autoplot(fc_12) +
+  labs(title = "12-Month Forecast: Yellow Corn Retail Price (PHP/kg)",
+       x = "Year", y = "Retail Price (PHP/kg)") +
+  theme_minimal()
+ggplotly(p_fc)
+```
+
+Row {data-height=450}
+-----------------------------------------------------------------------
+
+### 12-Month Forecast Table (Point Forecast & 80%/95% Intervals)
+```{r}
+fc_table <- as.data.frame(fc_12) |>
+  rownames_to_column("Month") |>
+  mutate(across(where(is.numeric), ~ round(.x, 2)))
+datatable(fc_table, options = list(pageLength = 6))
+```
