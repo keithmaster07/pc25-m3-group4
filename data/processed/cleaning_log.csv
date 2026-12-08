@@ -1,0 +1,5 @@
+step,rows_before,rows_after,reason
+1. Remove duplicate records in D1,1440,1440,Ensure unique province-year-crop-ecosystem observations using distinct()
+2. Impute missing yield and farmgate price in D1,1440,1440,Exact deterministic recovery for yield (production/area) and grouped median imputation for price to preserve sample size
+3. Left join D1 (Production) with D2 (Climate) on province + year,1440,1440,Enrich provincial production records with 4 agro-climate variables; 0 unmatched keys
+4. Flag yield outliers via 1.5x IQR rule,1440,1440,Flagged extreme values; retained all rows because high yields reflect legitimate irrigated yellow-corn hubs

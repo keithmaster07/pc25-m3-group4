@@ -1,0 +1,5 @@
+id,name,publisher,url,date_accessed,rows,cols,unit_of_observation,join_key,role,license
+D1,Corn production and area harvested by province 2015-2024,PSA,https://openstat.psa.gov.ph,2026-12-08,1440,11,province-year-crop-ecosystem,province+year,Primary,Open data
+D2,Provincial agroclimatology weather indicators 2015-2026,NASA POWER,https://power.larc.nasa.gov/data-access-viewer/,2026-12-08,432,7,province-year,province+year,Supplementary,Open data
+D3,Monthly retail and wholesale price of yellow corn grain 2018-2026,PSA,https://openstat.psa.gov.ph,2026-12-08,108,6,month,none (time series),Time series,Open data
+D4,Corn production and area harvested by province 2025-2026,PSA,https://openstat.psa.gov.ph,2026-12-08,288,11,province-year-crop-ecosystem,province+year,Validation,Open data

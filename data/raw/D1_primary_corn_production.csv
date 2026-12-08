@@ -1,0 +1,1441 @@
+year,region,province,island_group,crop_type,ecosystem,area_harvested_ha,production_mt,yield_mt_ha,farmgate_price_php_kg,high_yield
+2015,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,3464.9,14587.23,4.21,13.74,1
+2015,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,1904.5,7294.24,3.83,14.1,1
+2015,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,2399.5,7510.44,3.13,15.35,0
+2015,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,9447.3,29664.52,3.14,13.91,0
+2016,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,4059.0,16560.72,4.08,13.23,1
+2016,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,5228.4,16783.16,3.21,13.89,0
+2016,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,3299.2,10491.46,3.18,15.5,0
+2016,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,3518.4,7740.48,2.2,15.68,0
+2017,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,2537.4,11189.93,4.41,15.19,1
+2017,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,1835.5,8480.01,4.62,14.72,1
+2017,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,646.5,2573.07,3.98,15.03,1
+2017,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,4342.2,14285.84,3.29,15.62,0
+2018,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,4019.0,16558.28,4.12,15.0,1
+2018,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,2466.4,8928.37,3.62,16.45,0
+2018,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,2797.9,9792.65,3.5,15.81,0
+2018,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,8028.8,23042.66,2.87,15.3,0
+2019,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,2068.1,7693.33,3.72,15.81,0
+2019,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,3042.3,11134.82,3.66,14.15,0
+2019,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,4201.1,17518.59,4.17,,1
+2019,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,1250.4,2475.79,1.98,17.39,0
+2020,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,2112.0,9905.28,4.69,15.39,1
+2020,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,2069.9,9273.15,4.48,16.53,1
+2020,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,4007.5,14507.15,3.62,18.44,0
+2020,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,6709.7,24825.89,3.7,16.97,0
+2021,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,3619.0,16719.78,4.62,17.74,1
+2021,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,3436.3,14020.1,4.08,17.7,1
+2021,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,3914.8,15189.42,3.88,18.16,1
+2021,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,7286.9,23172.34,3.18,17.46,0
+2022,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,2067.2,11162.88,5.4,15.62,1
+2022,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,5507.9,24400.0,4.43,17.28,1
+2022,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,608.9,2319.91,3.81,18.79,1
+2022,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,4698.2,17618.25,3.75,17.54,0
+2023,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,1061.7,4851.97,4.57,18.47,1
+2023,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,2054.8,8280.84,4.03,17.42,1
+2023,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,1645.4,5084.29,3.09,19.51,0
+2023,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,6058.9,20660.85,3.41,19.55,0
+2024,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Irrigated,2936.6,15593.35,5.31,19.06,1
+2024,Region I (Ilocos Region),Ilocos Norte,Luzon,Yellow Corn,Rainfed,2466.5,8830.07,3.58,18.04,0
+2024,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Irrigated,991.2,3132.19,3.16,18.8,0
+2024,Region I (Ilocos Region),Ilocos Norte,Luzon,White Corn,Rainfed,8701.7,22189.34,2.55,19.87,0
+2015,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,3920.5,17995.1,4.59,12.0,1
+2015,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,4989.6,21854.45,4.38,12.33,1
+2015,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,3997.5,17828.85,4.46,12.99,1
+2015,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,2461.0,8564.28,3.48,14.96,0
+2016,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,3732.9,15864.82,4.25,13.94,1
+2016,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,3000.6,13742.75,4.58,14.49,1
+2016,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,2458.9,10081.49,4.1,16.39,1
+2016,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,4823.0,16157.05,3.35,15.83,0
+2017,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,4648.3,23520.4,5.06,14.37,1
+2017,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,5283.1,22664.5,4.29,13.99,1
+2017,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,2103.5,9002.98,4.28,15.31,1
+2017,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,8323.1,27466.23,3.3,15.65,0
+2018,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,3326.9,18930.06,5.69,15.13,1
+2018,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,1941.2,7997.74,4.12,14.49,1
+2018,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,639.0,2504.88,3.92,15.51,1
+2018,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,5549.9,19868.64,3.58,16.26,0
+2019,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,1621.5,8431.8,5.2,13.53,1
+2019,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,7533.4,34050.97,4.52,15.27,1
+2019,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,666.5,2885.94,4.33,17.23,1
+2019,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,2715.4,8417.74,3.1,16.62,0
+2020,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,3889.9,19838.49,5.1,15.53,1
+2020,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,7283.9,30009.67,4.12,15.78,1
+2020,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,867.5,3409.28,3.93,16.92,1
+2020,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,7007.8,28661.9,4.09,17.78,1
+2021,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,2736.0,13406.4,4.9,16.63,1
+2021,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,3219.0,15225.87,4.73,16.3,1
+2021,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,3810.9,16767.96,4.4,16.38,1
+2021,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,6335.0,16280.95,2.57,16.98,0
+2022,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,2621.0,14074.77,5.37,17.0,1
+2022,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,5824.1,25567.8,4.39,15.81,1
+2022,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,3716.8,15238.88,4.1,18.75,1
+2022,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,3352.7,13343.75,3.98,17.44,1
+2023,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,1914.9,9229.82,4.82,17.82,1
+2023,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,8443.2,31324.27,3.71,18.07,0
+2023,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,2006.1,8706.47,4.34,20.56,1
+2023,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,4549.6,18471.38,4.06,19.46,1
+2024,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Irrigated,1734.4,8064.96,4.65,17.92,1
+2024,Region I (Ilocos Region),Ilocos Sur,Luzon,Yellow Corn,Rainfed,3460.5,14049.63,4.06,19.08,1
+2024,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Irrigated,1558.3,7090.26,4.55,19.49,1
+2024,Region I (Ilocos Region),Ilocos Sur,Luzon,White Corn,Rainfed,3376.1,14010.82,4.15,18.6,1
+2015,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,3874.7,17048.68,4.4,14.51,1
+2015,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,4336.5,14787.46,3.41,13.45,0
+2015,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,4100.9,12753.8,3.11,13.78,0
+2015,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,7497.0,20016.99,2.67,15.73,0
+2016,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,2695.9,11565.41,4.29,14.64,1
+2016,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,8372.8,28048.88,3.35,14.87,0
+2016,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,3935.4,13144.24,3.34,14.97,0
+2016,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,3066.6,8065.16,2.63,14.25,0
+2017,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,2035.3,8059.79,3.96,14.86,1
+2017,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,5997.1,27406.75,4.57,14.28,1
+2017,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,2265.3,6456.1,2.85,16.26,0
+2017,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,8775.8,24133.45,2.75,13.85,0
+2018,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,1742.4,7474.9,4.29,14.57,1
+2018,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,5308.8,20014.18,3.77,14.73,0
+2018,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,3689.3,13318.37,3.61,16.52,0
+2018,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,6857.3,22971.96,3.35,15.56,0
+2019,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,3347.2,13890.88,4.15,17.03,1
+2019,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,1517.4,5432.29,3.58,16.07,0
+2019,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,2185.8,7322.43,3.35,16.96,0
+2019,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,5202.6,16856.42,3.24,15.82,0
+2020,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,2436.0,9354.24,3.84,15.44,1
+2020,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,4788.8,17287.57,3.61,15.23,0
+2020,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,2695.0,8974.35,3.33,16.93,0
+2020,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,1896.2,5840.3,3.08,17.27,0
+2021,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,2716.7,12496.82,4.6,17.48,1
+2021,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,7061.5,24715.25,3.5,16.85,0
+2021,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,2493.5,9899.2,3.97,18.9,1
+2021,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,7251.5,18708.87,2.58,17.96,0
+2022,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,2721.0,13768.26,5.06,18.97,1
+2022,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,8284.5,30486.96,3.68,16.68,0
+2022,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,3157.4,14050.43,4.45,17.41,1
+2022,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,4076.2,14633.56,3.59,17.66,0
+2023,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,3435.6,14841.79,4.32,18.12,1
+2023,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,2541.4,9326.94,3.67,17.72,0
+2023,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,2538.0,8096.22,3.19,18.54,0
+2023,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,5567.3,18984.49,3.41,18.67,0
+2024,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Irrigated,3666.9,16171.03,4.41,19.22,1
+2024,Region I (Ilocos Region),La Union,Luzon,Yellow Corn,Rainfed,9640.4,34705.44,3.6,17.64,0
+2024,Region I (Ilocos Region),La Union,Luzon,White Corn,Irrigated,3748.6,12370.38,3.3,18.97,0
+2024,Region I (Ilocos Region),La Union,Luzon,White Corn,Rainfed,5465.1,16668.56,3.05,18.24,0
+2015,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,4842.0,21256.38,4.39,13.48,1
+2015,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,1132.4,4552.25,4.02,13.74,1
+2015,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,1288.8,3853.51,2.99,15.08,0
+2015,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,7849.0,18052.7,2.3,13.36,0
+2016,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,3822.9,15788.58,4.13,15.31,1
+2016,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,6192.3,25388.43,4.1,15.34,1
+2016,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,3621.6,13979.38,,15.69,1
+2016,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,5940.3,16157.62,2.72,16.45,0
+2017,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,2588.5,12528.34,4.84,15.44,1
+2017,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,4990.7,21709.54,4.35,14.29,1
+2017,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,497.0,2176.86,4.38,16.05,1
+2017,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,4289.9,14928.85,3.48,15.63,0
+2018,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,3418.9,18530.44,5.42,15.86,1
+2018,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,3968.6,17699.96,4.46,15.27,1
+2018,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,3584.1,15375.79,4.29,16.05,1
+2018,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,1779.3,4982.04,2.8,15.83,0
+2019,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,1278.9,6279.4,4.91,15.85,1
+2019,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,5507.4,18835.31,3.42,15.38,0
+2019,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,4450.7,17446.74,3.92,16.09,1
+2019,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,7535.0,21474.75,2.85,15.71,0
+2020,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,1893.7,9601.06,5.07,15.89,1
+2020,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,6222.0,26816.82,4.31,16.68,1
+2020,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,2926.9,12966.17,4.43,18.14,1
+2020,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,8209.4,26844.74,3.27,16.57,0
+2021,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,3290.2,17043.24,5.18,16.77,1
+2021,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,4445.8,17605.37,3.96,16.12,1
+2021,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,2555.6,11372.42,4.45,16.9,1
+2021,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,6197.8,23365.71,3.77,18.51,0
+2022,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,260.6,1214.4,4.66,16.12,1
+2022,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,3737.5,16631.88,4.45,17.01,1
+2022,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,3806.2,12598.52,3.31,17.48,0
+2022,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,3133.0,8271.12,2.64,16.6,0
+2023,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,2954.4,13826.59,4.68,17.4,1
+2023,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,7101.1,26487.1,3.73,16.83,0
+2023,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,1180.6,4639.76,3.93,19.32,1
+2023,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,3947.5,12908.32,3.27,19.84,0
+2024,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Irrigated,1166.7,5436.82,4.66,17.01,1
+2024,Region I (Ilocos Region),Pangasinan,Luzon,Yellow Corn,Rainfed,5056.0,18353.28,3.63,17.51,0
+2024,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Irrigated,678.8,2436.89,3.59,18.04,0
+2024,Region I (Ilocos Region),Pangasinan,Luzon,White Corn,Rainfed,7019.8,28289.79,4.03,20.93,1
+2015,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,10084.1,51832.27,5.14,14.87,1
+2015,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,7199.1,29084.36,,13.79,1
+2015,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,2087.3,6804.6,3.26,14.96,0
+2015,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,23929.8,68199.93,2.85,15.25,0
+2016,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,8260.7,35686.22,4.32,14.2,1
+2016,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,29831.4,95758.79,3.21,14.96,0
+2016,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,9456.6,38488.36,4.07,15.06,1
+2016,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,12356.5,43124.19,3.49,14.88,0
+2017,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,9113.3,41830.05,4.59,15.66,1
+2017,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,9015.1,35789.95,3.97,13.43,1
+2017,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,2202.1,9160.74,4.16,16.45,1
+2017,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,7714.4,29314.72,3.8,14.06,1
+2018,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,3324.3,16953.93,5.1,15.66,1
+2018,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,4535.0,17459.75,3.85,14.45,1
+2018,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,3669.0,14162.34,3.86,16.38,1
+2018,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,21233.8,62639.71,2.95,15.91,0
+2019,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,5799.9,25925.55,4.47,15.39,1
+2019,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,22580.2,98223.87,4.35,13.87,1
+2019,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,11322.6,34760.38,3.07,17.49,0
+2019,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,32879.0,101596.11,3.09,17.61,0
+2020,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,6131.3,32128.01,5.24,14.73,1
+2020,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,24443.3,112683.61,4.61,15.56,1
+2020,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,3017.2,13124.82,4.35,16.67,1
+2020,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,8724.9,27570.68,3.16,16.59,0
+2021,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,4976.2,23437.9,4.71,18.0,1
+2021,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,21186.0,96608.16,4.56,16.9,1
+2021,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,2662.8,12195.62,4.58,17.18,1
+2021,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,15990.9,61564.96,3.85,19.43,1
+2022,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,13649.7,64290.09,4.71,17.26,1
+2022,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,4865.6,22089.82,4.54,16.51,1
+2022,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,5419.6,23737.85,4.38,17.59,1
+2022,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,22070.9,78793.11,3.57,18.5,0
+2023,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,8270.8,38045.68,4.6,18.1,1
+2023,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,20792.7,96270.2,4.63,18.04,1
+2023,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,7936.2,34998.64,4.41,19.45,1
+2023,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,24459.1,79002.89,3.23,19.74,0
+2024,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Irrigated,13413.3,64786.24,4.83,19.17,1
+2024,Region II (Cagayan Valley),Cagayan,Luzon,Yellow Corn,Rainfed,29476.9,130287.9,4.42,19.28,1
+2024,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Irrigated,5451.5,22896.3,4.2,18.15,1
+2024,Region II (Cagayan Valley),Cagayan,Luzon,White Corn,Rainfed,17000.2,56440.66,3.32,18.72,0
+2015,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,14786.7,63582.81,4.3,12.49,1
+2015,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,30213.4,129615.49,4.29,13.7,1
+2015,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,10097.3,34734.71,3.44,15.17,0
+2015,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,28135.0,65835.9,2.34,14.1,0
+2016,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,8891.4,33076.01,,14.65,0
+2016,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,18554.2,65310.78,3.52,13.31,0
+2016,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,10565.4,36133.67,3.42,14.15,0
+2016,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,31522.5,76284.45,2.42,15.44,0
+2017,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,9230.0,46242.3,5.01,14.09,1
+2017,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,21881.5,88401.26,4.04,14.9,1
+2017,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,9415.4,37190.83,3.95,17.01,1
+2017,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,9675.5,34541.53,3.57,15.26,0
+2018,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,2914.5,15680.01,5.38,14.8,1
+2018,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,29316.1,118437.04,4.04,13.76,1
+2018,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,3520.6,10209.74,2.9,16.06,0
+2018,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,28736.3,91381.43,3.18,16.31,0
+2019,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,9327.7,41321.71,4.43,16.22,1
+2019,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,12820.6,46282.37,3.61,15.87,0
+2019,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,10959.3,33645.05,3.07,18.71,0
+2019,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,6076.2,13367.64,2.2,17.49,0
+2020,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,9478.9,42275.89,4.46,16.87,1
+2020,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,20061.7,77638.78,3.87,15.73,1
+2020,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,4256.7,13664.01,3.21,17.0,0
+2020,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,17647.7,52237.19,2.96,17.0,0
+2021,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,4337.6,20430.1,4.71,16.97,1
+2021,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,20822.1,93907.67,4.51,18.04,1
+2021,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,8192.8,32771.2,4.0,18.0,1
+2021,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,14230.4,46106.5,3.24,17.48,0
+2022,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,15405.1,68398.64,4.44,16.89,1
+2022,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,24173.6,94277.04,3.9,17.9,1
+2022,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,12307.4,44798.94,3.64,17.72,0
+2022,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,29928.1,92178.55,3.08,16.88,0
+2023,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,10072.5,47340.75,4.7,17.69,1
+2023,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,4688.8,16926.57,3.61,17.3,0
+2023,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,12050.4,40127.83,3.33,20.09,0
+2023,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,7217.5,22157.72,3.07,18.31,0
+2024,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Irrigated,10482.2,44758.99,4.27,18.9,1
+2024,Region II (Cagayan Valley),Isabela,Luzon,Yellow Corn,Rainfed,32854.1,126159.74,3.84,19.35,1
+2024,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Irrigated,11904.3,37855.67,3.18,21.54,0
+2024,Region II (Cagayan Valley),Isabela,Luzon,White Corn,Rainfed,28015.7,87689.14,3.13,18.95,0
+2015,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,1998.0,9030.96,4.52,12.37,1
+2015,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,5684.8,20124.19,3.54,14.68,0
+2015,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,784.9,2503.83,3.19,13.33,0
+2015,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,2929.6,7294.7,2.49,15.87,0
+2016,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,4195.1,17409.67,4.15,13.76,1
+2016,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,5908.3,21210.8,3.59,13.14,0
+2016,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,3026.2,8503.62,2.81,14.36,0
+2016,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,2771.6,8120.79,2.93,15.64,0
+2017,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,4126.5,17826.48,4.32,14.43,1
+2017,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,6847.7,20817.01,3.04,15.08,0
+2017,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,4095.1,13227.17,3.23,16.44,0
+2017,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,4360.3,11031.56,2.53,15.32,0
+2018,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,3934.5,16131.45,4.1,15.95,1
+2018,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,7542.3,23079.44,3.06,14.55,0
+2018,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,4437.0,12867.3,2.9,16.76,0
+2018,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,3732.0,10710.84,2.87,15.99,0
+2019,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,3354.6,14022.23,4.18,15.68,1
+2019,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,6981.2,21641.72,3.1,16.88,0
+2019,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,1456.0,5314.4,3.65,17.16,0
+2019,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,7308.5,18125.08,2.48,15.54,0
+2020,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,3046.8,13984.81,4.59,15.93,1
+2020,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,8768.7,31830.38,3.63,15.93,0
+2020,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,1455.3,6374.21,4.38,17.56,1
+2020,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,1093.1,3486.99,3.19,18.02,0
+2021,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,1372.5,6629.18,4.83,17.74,1
+2021,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,3892.2,15452.03,3.97,16.86,1
+2021,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,1073.9,4177.47,3.89,17.85,1
+2021,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,6835.3,21531.2,3.15,17.17,0
+2022,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,3880.5,15560.8,4.01,16.26,1
+2022,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,6888.3,23351.34,3.39,17.27,0
+2022,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,3580.2,12817.12,3.58,18.08,0
+2022,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,6100.4,13969.92,2.29,19.11,0
+2023,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,1420.7,6393.15,4.5,18.32,1
+2023,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,5087.6,17755.72,3.49,17.63,0
+2023,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,793.4,2761.03,3.48,18.27,0
+2023,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,2518.6,7152.82,2.84,18.96,0
+2024,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Irrigated,2698.7,13304.59,4.93,17.67,1
+2024,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,Yellow Corn,Rainfed,2721.7,8655.01,3.18,19.81,0
+2024,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Irrigated,150.0,537.0,3.58,21.17,0
+2024,Region II (Cagayan Valley),Nueva Vizcaya,Luzon,White Corn,Rainfed,8542.7,28020.06,3.28,19.91,0
+2015,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,2362.0,10676.24,4.52,15.07,1
+2015,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,6615.0,27121.5,4.1,11.39,1
+2015,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,703.8,2653.33,3.77,14.06,0
+2015,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,3331.4,11060.25,3.32,14.34,0
+2016,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,989.1,4569.64,4.62,14.14,1
+2016,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,7203.0,33493.95,4.65,13.28,1
+2016,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,3422.6,10644.29,3.11,15.31,0
+2016,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,5937.7,16981.82,2.86,15.04,0
+2017,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,1635.2,6589.86,4.03,13.58,1
+2017,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,6666.7,24600.12,3.69,14.79,0
+2017,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,3905.5,16754.6,4.29,15.58,1
+2017,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,1829.6,5250.95,2.87,16.13,0
+2018,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,2837.8,14841.69,5.23,14.92,1
+2018,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,3728.6,14765.26,3.96,13.38,1
+2018,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,3716.7,13640.29,3.67,16.13,0
+2018,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,3687.7,10804.96,2.93,16.8,0
+2019,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,3169.0,14070.36,4.44,16.61,1
+2019,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,2903.2,10161.2,3.5,15.6,0
+2019,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,2084.2,8357.64,4.01,16.53,1
+2019,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,8680.4,26214.81,3.02,16.73,0
+2020,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,1275.7,5906.49,4.63,16.99,1
+2020,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,8367.2,27444.42,3.28,15.13,0
+2020,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,1411.5,4883.79,3.46,17.21,0
+2020,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,7148.6,19730.14,2.76,17.68,0
+2021,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,816.9,3708.73,4.54,16.52,1
+2021,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,3120.2,13822.49,4.43,17.96,1
+2021,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,3788.7,14321.29,3.78,17.77,0
+2021,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,3079.8,11302.87,3.67,18.77,0
+2022,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,3502.6,17653.1,5.04,16.42,1
+2022,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,4762.1,18762.67,3.94,17.2,1
+2022,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,3028.4,11871.33,3.92,19.35,1
+2022,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,8903.7,33121.76,3.72,18.29,0
+2023,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,1576.4,7692.83,4.88,18.41,1
+2023,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,7597.1,32363.65,4.26,18.2,1
+2023,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,4329.1,13982.99,3.23,19.48,0
+2023,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,1148.3,3720.49,3.24,19.26,0
+2024,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Irrigated,353.8,1574.41,4.45,18.01,1
+2024,Region II (Cagayan Valley),Quirino,Luzon,Yellow Corn,Rainfed,4397.2,22777.5,5.18,17.43,1
+2024,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Irrigated,3174.3,13490.78,4.25,18.62,1
+2024,Region II (Cagayan Valley),Quirino,Luzon,White Corn,Rainfed,1316.3,4699.19,3.57,20.0,0
+2015,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,1732.1,6270.2,3.62,14.32,0
+2015,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,4123.0,18965.8,4.6,12.74,1
+2015,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,2667.3,8828.76,3.31,14.88,0
+2015,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,1127.1,3212.23,2.85,15.06,0
+2016,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,1513.7,6947.88,4.59,14.53,1
+2016,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,2252.3,9684.89,4.3,13.19,1
+2016,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,3188.3,12976.38,4.07,16.0,1
+2016,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,1834.6,5815.68,3.17,14.75,0
+2017,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,1351.0,5322.94,3.94,14.84,1
+2017,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,8217.0,32457.15,3.95,14.25,1
+2017,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,3103.6,9900.48,3.19,17.17,0
+2017,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,9842.5,30511.75,3.1,16.09,0
+2018,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,150.0,781.5,5.21,16.33,1
+2018,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,2964.2,13220.33,4.46,14.91,1
+2018,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,3870.2,17919.03,4.63,15.95,1
+2018,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,7972.6,26150.13,3.28,17.26,0
+2019,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,3856.8,17008.49,4.41,15.54,1
+2019,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,2596.4,10385.6,4.0,16.1,1
+2019,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,1567.1,5923.64,3.78,16.25,0
+2019,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,8859.4,20996.78,2.37,16.43,0
+2020,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,2080.6,9362.7,4.5,15.36,1
+2020,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,3787.0,14049.77,3.71,15.6,0
+2020,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,1417.6,5287.65,3.73,17.81,0
+2020,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,1713.7,6837.66,3.99,17.42,1
+2021,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,2382.0,11147.76,4.68,15.1,1
+2021,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,6432.0,24956.16,3.88,16.3,1
+2021,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,1179.8,4660.21,3.95,19.02,1
+2021,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,7529.1,31245.77,4.15,17.86,1
+2022,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,1828.6,9015.0,4.93,17.5,1
+2022,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,1571.8,6601.56,4.2,15.71,1
+2022,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,917.8,3753.8,4.09,19.0,1
+2022,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,1745.5,5917.24,3.39,18.55,0
+2023,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,241.3,1064.13,4.41,17.78,1
+2023,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,6895.6,22479.66,3.26,17.2,0
+2023,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,3068.4,11997.44,3.91,20.17,1
+2023,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,4437.1,12823.22,2.89,20.95,0
+2024,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Irrigated,863.3,3910.75,4.53,17.24,1
+2024,Region III (Central Luzon),Bulacan,Luzon,Yellow Corn,Rainfed,7455.4,28181.41,3.78,18.04,0
+2024,Region III (Central Luzon),Bulacan,Luzon,White Corn,Irrigated,3272.3,13678.21,4.18,18.32,1
+2024,Region III (Central Luzon),Bulacan,Luzon,White Corn,Rainfed,3297.3,11837.31,3.59,20.21,0
+2015,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,1869.1,7663.31,4.1,13.02,1
+2015,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,2453.2,8046.5,3.28,14.87,0
+2015,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,1241.9,4098.27,3.3,15.54,0
+2015,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,5784.6,14172.27,2.45,14.33,0
+2016,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,2659.7,10053.67,3.78,14.5,0
+2016,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,6461.3,20482.32,3.17,14.09,0
+2016,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,3113.2,9806.58,3.15,16.27,0
+2016,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,8057.0,18208.82,2.26,14.71,0
+2017,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,2882.9,12540.62,4.35,13.53,1
+2017,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,5192.6,17291.36,3.33,14.13,0
+2017,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,2234.4,7016.02,3.14,16.43,0
+2017,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,2815.9,8306.91,2.95,16.61,0
+2018,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,617.6,2803.9,4.54,,1
+2018,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,2453.9,8392.34,3.42,16.04,0
+2018,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,1345.5,5018.72,3.73,16.96,0
+2018,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,7451.1,16466.93,2.21,16.34,0
+2019,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,951.8,4235.51,4.45,15.83,1
+2019,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,4522.4,15285.71,3.38,15.64,0
+2019,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,2692.3,8534.59,3.17,16.5,0
+2019,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,8424.1,25609.26,3.04,17.12,0
+2020,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,4178.4,17925.34,4.29,15.82,1
+2020,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,8972.9,33468.92,3.73,17.15,0
+2020,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,4133.1,15003.15,3.63,17.01,0
+2020,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,2260.8,5765.04,2.55,17.48,0
+2021,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,3617.6,16749.49,4.63,18.26,1
+2021,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,2945.2,10838.34,3.68,16.37,0
+2021,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,2368.1,7577.92,3.2,19.22,0
+2021,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,2015.0,6387.55,3.17,17.75,0
+2022,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,1242.3,6012.73,4.84,18.13,1
+2022,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,5894.1,22810.17,3.87,18.03,1
+2022,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,3930.9,15094.66,3.84,18.84,1
+2022,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,4063.4,12068.3,2.97,17.84,0
+2023,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,1568.3,7386.69,4.71,16.6,1
+2023,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,8364.2,31700.32,3.79,17.42,1
+2023,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,1384.7,4680.29,3.38,19.11,0
+2023,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,7941.9,18504.63,2.33,20.09,0
+2024,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Irrigated,3063.6,15195.46,4.96,18.76,1
+2024,Region III (Central Luzon),Nueva Ecija,Luzon,Yellow Corn,Rainfed,7947.4,25590.63,3.22,,0
+2024,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Irrigated,2323.1,7085.45,3.05,19.16,0
+2024,Region III (Central Luzon),Nueva Ecija,Luzon,White Corn,Rainfed,1885.7,5185.68,2.75,19.32,0
+2015,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,3123.3,13523.89,4.33,13.6,1
+2015,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,7924.6,26071.93,3.29,12.77,0
+2015,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,3819.8,13522.09,3.54,14.95,0
+2015,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,7008.5,22497.28,3.21,14.97,0
+2016,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,1635.9,5921.96,3.62,13.82,0
+2016,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,3933.2,13176.22,3.35,13.67,0
+2016,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,2137.8,6862.34,3.21,15.11,0
+2016,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,8468.1,23626.0,2.79,,0
+2017,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,701.7,3171.68,4.52,14.79,1
+2017,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,9661.1,38934.23,4.03,14.61,1
+2017,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,1479.4,5192.69,3.51,14.83,0
+2017,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,9089.9,29542.18,3.25,16.21,0
+2018,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,3232.0,14544.0,4.5,14.5,1
+2018,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,8898.0,36481.8,4.1,16.66,1
+2018,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,2568.3,9708.17,,15.94,0
+2018,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,1591.9,3629.53,2.28,16.69,0
+2019,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,3044.3,12572.96,4.13,14.59,1
+2019,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,2736.7,8264.83,3.02,16.88,0
+2019,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,1720.3,6795.18,3.95,17.28,1
+2019,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,7337.3,23039.12,3.14,16.8,0
+2020,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,3610.7,15201.05,4.21,17.07,1
+2020,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,8361.8,30604.19,3.66,16.82,0
+2020,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,1618.6,6425.84,3.97,17.74,1
+2020,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,8320.9,24213.82,2.91,17.03,0
+2021,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,2626.4,12370.34,4.71,17.17,1
+2021,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,2672.6,12587.95,4.71,16.6,1
+2021,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,3128.4,12106.91,3.87,19.19,1
+2021,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,2109.6,6856.2,3.25,18.96,0
+2022,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,1883.7,8778.04,4.66,16.35,1
+2022,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,5375.0,20210.0,3.76,18.41,0
+2022,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,3389.9,11898.55,3.51,20.65,0
+2022,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,6793.1,20311.37,2.99,18.9,0
+2023,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,1831.3,9046.62,4.94,16.49,1
+2023,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,3860.1,16482.63,4.27,17.95,1
+2023,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,2204.0,7669.92,3.48,18.59,0
+2023,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,3866.3,10400.35,2.69,19.39,0
+2024,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Irrigated,1860.5,8465.28,4.55,19.42,1
+2024,Region III (Central Luzon),Pampanga,Luzon,Yellow Corn,Rainfed,3619.4,14911.93,4.12,18.54,1
+2024,Region III (Central Luzon),Pampanga,Luzon,White Corn,Irrigated,2167.5,8431.58,3.89,18.99,1
+2024,Region III (Central Luzon),Pampanga,Luzon,White Corn,Rainfed,1912.5,5622.75,2.94,18.19,0
+2015,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,3457.8,14868.54,4.3,13.48,1
+2015,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,4620.5,15663.5,3.39,13.46,0
+2015,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,3413.8,11982.44,3.51,,0
+2015,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,1666.7,4083.42,2.45,13.09,0
+2016,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,3323.4,14357.09,4.32,13.27,1
+2016,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,3994.1,15377.28,3.85,13.11,1
+2016,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,3159.8,11880.85,3.76,16.14,0
+2016,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,6251.3,15815.79,2.53,15.53,0
+2017,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,3058.7,11867.76,3.88,14.12,1
+2017,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,3629.6,12449.53,3.43,15.52,0
+2017,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,3086.9,9816.34,3.18,17.09,0
+2017,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,5900.9,14575.22,2.47,16.45,0
+2018,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,2543.3,10096.9,3.97,15.2,1
+2018,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,9099.9,33032.64,3.63,14.94,0
+2018,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,3962.7,13988.33,3.53,17.04,0
+2018,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,8983.5,24075.78,2.68,16.65,0
+2019,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,4141.8,16650.04,4.02,16.56,1
+2019,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,8246.5,26141.4,3.17,14.58,0
+2019,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,2604.9,7476.06,2.87,16.53,0
+2019,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,7742.5,26092.22,3.37,16.0,0
+2020,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,3590.7,15260.47,4.25,17.5,1
+2020,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,8755.1,31343.26,3.58,15.97,0
+2020,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,4075.5,13612.17,3.34,16.03,0
+2020,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,9283.2,25992.96,2.8,16.69,0
+2021,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,3784.0,15287.36,4.04,15.48,1
+2021,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,6014.4,23636.59,3.93,17.92,1
+2021,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,2849.0,10256.4,3.6,16.89,0
+2021,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,5186.0,12809.42,2.47,18.0,0
+2022,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,1614.8,7847.93,4.86,17.9,1
+2022,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,3078.1,12035.37,3.91,16.72,1
+2022,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,2719.1,9571.23,3.52,17.52,0
+2022,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,2488.3,6992.12,2.81,18.65,0
+2023,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,2779.7,13064.59,4.7,18.12,1
+2023,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,4446.2,16317.55,3.67,18.25,0
+2023,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,837.7,3200.01,3.82,19.74,1
+2023,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,3935.1,13930.25,3.54,18.59,0
+2024,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Irrigated,534.2,2350.48,4.4,18.39,1
+2024,Region III (Central Luzon),Tarlac,Luzon,Yellow Corn,Rainfed,5652.2,22721.84,4.02,17.5,1
+2024,Region III (Central Luzon),Tarlac,Luzon,White Corn,Irrigated,3647.2,11926.34,3.27,19.22,0
+2024,Region III (Central Luzon),Tarlac,Luzon,White Corn,Rainfed,8451.3,26875.13,3.18,20.68,0
+2015,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,3500.2,15330.88,4.38,14.99,1
+2015,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,2745.7,9719.78,3.54,15.16,0
+2015,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,2138.7,8512.03,3.98,15.13,1
+2015,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,811.6,2905.53,3.58,15.43,0
+2016,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,893.3,3948.39,4.42,14.24,1
+2016,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,3183.5,12542.99,3.94,14.16,1
+2016,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,1166.9,4690.94,4.02,16.09,1
+2016,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,2928.2,8433.22,2.88,15.44,0
+2017,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,1909.9,8479.96,4.44,15.26,1
+2017,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,9203.2,38837.5,4.22,14.72,1
+2017,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,1039.1,3668.02,3.53,15.56,0
+2017,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,4600.8,13802.4,3.0,15.93,0
+2018,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,3692.9,17688.99,4.79,16.6,1
+2018,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,1415.1,6028.33,4.26,13.76,1
+2018,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,1158.3,4714.28,4.07,16.21,1
+2018,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,8468.5,31418.14,3.71,16.02,0
+2019,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,2757.8,11693.07,4.24,16.31,1
+2019,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,8973.5,34189.04,3.81,15.27,1
+2019,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,477.4,1880.96,3.94,16.72,1
+2019,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,9185.4,25351.7,2.76,16.49,0
+2020,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,2696.8,12270.44,4.55,15.45,1
+2020,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,2663.2,10626.17,3.99,15.96,1
+2020,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,1783.6,7116.56,3.99,16.37,1
+2020,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,7265.9,18964.0,2.61,16.79,0
+2021,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,4109.1,16189.85,3.94,17.65,1
+2021,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,2084.8,7609.52,3.65,18.04,0
+2021,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,271.5,952.96,3.51,18.93,0
+2021,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,1585.4,4724.49,2.98,17.52,0
+2022,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,787.5,3764.25,4.78,17.42,1
+2022,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,9647.6,41581.16,4.31,16.92,1
+2022,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,3289.2,14308.02,4.35,19.7,1
+2022,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,7915.3,29444.92,3.72,19.0,0
+2023,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,2825.8,14072.48,4.98,17.63,1
+2023,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,5369.3,22175.21,4.13,17.61,1
+2023,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,150.0,591.0,3.94,17.32,1
+2023,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,6501.8,19180.31,2.95,18.83,0
+2024,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Irrigated,1963.6,8698.75,4.43,18.27,1
+2024,Region IV-A (CALABARZON),Batangas,Luzon,Yellow Corn,Rainfed,7547.7,30417.23,4.03,19.9,1
+2024,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Irrigated,384.5,1234.24,3.21,20.91,0
+2024,Region IV-A (CALABARZON),Batangas,Luzon,White Corn,Rainfed,4594.9,15209.12,3.31,18.8,0
+2015,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,2161.7,11111.14,5.14,12.68,1
+2015,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,5048.5,22566.8,4.47,13.63,1
+2015,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,1050.1,4725.45,4.5,15.48,1
+2015,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,8330.3,28406.32,3.41,14.25,0
+2016,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,403.9,1958.91,4.85,13.33,1
+2016,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,7160.3,32078.14,4.48,13.18,1
+2016,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,620.7,2172.45,3.5,14.81,0
+2016,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,9009.1,22883.11,2.54,15.97,0
+2017,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,1221.6,6608.86,5.41,15.02,1
+2017,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,1790.8,6787.13,3.79,16.12,1
+2017,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,2516.9,10193.44,4.05,16.17,1
+2017,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,3619.6,11474.13,3.17,15.24,0
+2018,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,4016.1,20923.88,5.21,12.91,1
+2018,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,1498.7,7163.79,4.78,14.88,1
+2018,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,2436.0,10888.92,4.47,15.97,1
+2018,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,4101.4,12550.28,3.06,17.7,0
+2019,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,2758.1,14617.93,5.3,15.65,1
+2019,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,4067.6,17124.6,4.21,14.96,1
+2019,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,520.3,2065.59,3.97,17.74,1
+2019,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,4066.9,13380.1,3.29,17.4,0
+2020,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,2837.1,15065.0,5.31,16.15,1
+2020,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,6909.8,29435.75,4.26,16.49,1
+2020,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,1338.8,5368.59,4.01,18.57,1
+2020,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,7432.5,26385.38,,16.47,0
+2021,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,2342.4,11993.09,5.12,16.3,1
+2021,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,7162.5,34236.75,4.78,16.66,1
+2021,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,3205.6,12501.84,3.9,17.88,1
+2021,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,2582.8,9633.84,3.73,15.68,0
+2022,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,3472.8,17641.82,5.08,17.46,1
+2022,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,8503.3,40560.74,4.77,18.64,1
+2022,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,1247.7,4691.35,3.76,18.36,0
+2022,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,3807.0,14504.67,3.81,18.18,1
+2023,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,4167.2,20460.95,4.91,17.89,1
+2023,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,8769.9,37535.17,4.28,17.62,1
+2023,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,2285.5,9393.41,4.11,19.29,1
+2023,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,3506.5,13079.24,3.73,18.86,0
+2024,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Irrigated,3988.2,22493.45,5.64,18.47,1
+2024,Region IV-A (CALABARZON),Cavite,Luzon,Yellow Corn,Rainfed,4205.7,20061.19,4.77,17.88,1
+2024,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Irrigated,3229.1,13885.13,4.3,19.79,1
+2024,Region IV-A (CALABARZON),Cavite,Luzon,White Corn,Rainfed,9178.8,30565.4,3.33,19.87,0
+2015,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,2333.1,10078.99,4.32,12.52,1
+2015,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,1749.5,4968.58,2.84,12.67,0
+2015,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,3355.6,12583.5,3.75,15.1,0
+2015,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,3661.5,11863.26,3.24,14.01,0
+2016,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,1548.8,6768.26,4.37,15.14,1
+2016,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,6830.4,25204.18,3.69,14.62,0
+2016,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,1184.3,4441.12,3.75,15.78,0
+2016,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,8670.1,28784.73,3.32,14.88,0
+2017,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,1174.1,5588.72,4.76,15.1,1
+2017,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,6442.5,25963.28,4.03,14.18,1
+2017,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,2470.9,8401.06,3.4,17.27,0
+2017,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,3078.3,10373.87,3.37,16.24,0
+2018,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,2900.4,13080.8,4.51,14.03,1
+2018,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,5691.5,24075.04,4.23,14.56,1
+2018,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,2723.2,10865.57,3.99,16.34,1
+2018,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,8737.6,30931.1,3.54,15.41,0
+2019,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,1362.9,5547.0,4.07,16.15,1
+2019,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,3980.3,15841.59,3.98,16.76,1
+2019,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,3521.7,12290.73,3.49,16.75,0
+2019,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,2120.2,5682.14,2.68,16.92,0
+2020,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,1104.0,5155.68,4.67,17.16,1
+2020,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,6848.1,25201.01,3.68,16.46,0
+2020,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,3891.5,15371.42,,16.86,1
+2020,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,2102.8,6792.04,3.23,15.74,0
+2021,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,2458.2,10816.08,4.4,17.6,1
+2021,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,3514.0,14020.86,3.99,15.64,1
+2021,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,4400.6,19054.6,4.33,17.19,1
+2021,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,9267.8,33920.15,3.66,17.17,0
+2022,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,4800.0,23280.0,4.85,17.4,1
+2022,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,8469.3,33538.43,3.96,17.64,1
+2022,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,3963.4,15972.5,4.03,17.91,1
+2022,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,5141.7,16864.78,3.28,17.36,0
+2023,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,3789.9,16978.75,4.48,18.68,1
+2023,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,1808.2,7594.44,4.2,17.57,1
+2023,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,3820.2,13714.52,3.59,19.16,0
+2023,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,4806.3,14274.71,2.97,17.72,0
+2024,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Irrigated,2166.8,10790.66,4.98,,1
+2024,Region IV-A (CALABARZON),Laguna,Luzon,Yellow Corn,Rainfed,9293.0,37264.93,4.01,18.52,1
+2024,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Irrigated,3668.5,11996.0,3.27,19.06,0
+2024,Region IV-A (CALABARZON),Laguna,Luzon,White Corn,Rainfed,3677.3,12208.64,3.32,18.5,0
+2015,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,3394.4,14290.42,4.21,13.21,1
+2015,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,4541.7,17076.79,3.76,12.98,0
+2015,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,3424.6,10410.78,3.04,15.26,0
+2015,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,5474.8,12811.03,2.34,13.79,0
+2016,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,4116.2,18358.25,4.46,13.05,1
+2016,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,2250.7,7584.86,3.37,14.3,0
+2016,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,4124.7,16292.56,3.95,15.59,1
+2016,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,1207.2,3331.87,2.76,15.24,0
+2017,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,3814.5,20216.85,5.3,16.75,1
+2017,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,6873.3,24675.15,3.59,14.87,0
+2017,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,2101.1,8362.38,3.98,15.6,1
+2017,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,6127.3,21261.73,3.47,15.18,0
+2018,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,2897.1,12979.01,,14.83,1
+2018,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,7353.9,28753.75,3.91,16.4,1
+2018,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,2541.1,10443.92,4.11,16.51,1
+2018,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,9163.1,26481.36,2.89,16.31,0
+2019,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,2325.7,10721.48,4.61,16.98,1
+2019,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,6166.0,27130.4,4.4,16.07,1
+2019,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,2576.1,9119.39,3.54,15.97,0
+2019,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,2919.9,7971.33,2.73,17.17,0
+2020,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,2458.0,10839.78,4.41,15.16,1
+2020,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,4502.0,21069.36,4.68,16.18,1
+2020,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,3388.0,11790.24,3.48,18.71,0
+2020,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,6708.1,20124.3,3.0,17.56,0
+2021,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,1883.5,9323.33,4.95,17.85,1
+2021,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,4385.3,17892.02,4.08,16.08,1
+2021,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,3159.2,11878.59,3.76,18.08,0
+2021,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,8362.6,25589.56,3.06,16.67,0
+2022,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,4034.2,17750.48,4.4,15.98,1
+2022,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,8786.9,44022.37,5.01,16.82,1
+2022,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,689.7,2365.67,3.43,18.56,0
+2022,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,3796.8,12111.79,3.19,19.2,0
+2023,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,3509.6,17723.48,5.05,17.82,1
+2023,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,2008.3,6968.8,3.47,17.35,0
+2023,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,3378.9,12569.51,3.72,20.53,0
+2023,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,2295.9,7002.5,3.05,19.27,0
+2024,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Irrigated,1704.8,7773.89,4.56,18.92,1
+2024,Region IV-A (CALABARZON),Quezon,Luzon,Yellow Corn,Rainfed,2795.3,11488.68,4.11,17.26,1
+2024,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Irrigated,3452.7,13638.16,3.95,20.53,1
+2024,Region IV-A (CALABARZON),Quezon,Luzon,White Corn,Rainfed,4269.4,13619.39,3.19,19.6,0
+2015,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,1205.5,4894.33,4.06,13.63,1
+2015,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,8415.6,32484.22,3.86,12.06,1
+2015,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,1599.0,4828.98,3.02,14.39,0
+2015,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,6121.7,14998.16,2.45,15.12,0
+2016,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,1635.3,5707.2,3.49,13.07,0
+2016,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,3598.9,13747.8,3.82,14.11,1
+2016,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,1626.0,4845.48,2.98,14.63,0
+2016,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,4446.1,10048.19,2.26,14.76,0
+2017,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,3052.9,13951.75,4.57,14.6,1
+2017,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,5795.8,22371.79,3.86,14.01,1
+2017,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,1135.3,4677.44,4.12,16.66,1
+2017,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,4541.7,13216.35,2.91,15.72,0
+2018,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,1354.2,4983.46,3.68,14.67,0
+2018,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,8135.0,28309.8,3.48,15.79,0
+2018,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,3150.3,12506.69,3.97,15.71,1
+2018,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,2597.3,8597.06,3.31,17.33,0
+2019,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,4206.4,15353.36,3.65,15.48,0
+2019,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,2829.3,9563.03,3.38,15.06,0
+2019,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,2359.5,8682.96,3.68,16.67,0
+2019,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,2128.2,5724.86,2.69,16.19,0
+2020,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,1917.7,9339.2,4.87,16.31,1
+2020,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,2986.5,12752.36,4.27,16.45,1
+2020,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,2686.5,8462.48,3.15,17.61,0
+2020,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,1657.3,4922.18,2.97,18.67,0
+2021,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,1410.4,6375.01,4.52,15.65,1
+2021,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,2110.2,8905.04,4.22,17.09,1
+2021,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,4571.4,21257.01,4.65,18.54,1
+2021,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,2372.3,8397.94,3.54,19.45,0
+2022,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,3620.0,16724.4,4.62,16.98,1
+2022,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,3402.5,13780.12,4.05,16.89,1
+2022,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,3349.9,13131.61,3.92,18.91,1
+2022,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,7663.3,19924.58,2.6,18.91,0
+2023,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,2301.8,10012.83,4.35,17.2,1
+2023,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,7660.2,31100.41,4.06,18.27,1
+2023,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,1005.4,3659.66,3.64,19.25,0
+2023,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,3926.3,11975.22,3.05,18.28,0
+2024,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Irrigated,1175.7,4820.37,4.1,18.45,1
+2024,Region V (Bicol Region),Albay,Luzon,Yellow Corn,Rainfed,2621.8,10015.28,3.82,18.28,1
+2024,Region V (Bicol Region),Albay,Luzon,White Corn,Irrigated,890.6,2894.45,3.25,18.76,0
+2024,Region V (Bicol Region),Albay,Luzon,White Corn,Rainfed,7876.4,22605.27,2.87,19.36,0
+2015,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,770.8,3129.45,4.06,13.45,1
+2015,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,5719.7,19446.98,3.4,14.22,0
+2015,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,1698.2,5485.19,3.23,14.87,0
+2015,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,3654.7,7930.7,2.17,15.32,0
+2016,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,1872.1,6777.0,3.62,15.35,0
+2016,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,1242.1,5191.98,4.18,14.33,1
+2016,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,2718.3,9323.77,3.43,15.76,0
+2016,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,8988.8,23730.43,2.64,15.83,0
+2017,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,783.1,3375.16,4.31,15.14,1
+2017,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,3765.5,15551.52,4.13,13.87,1
+2017,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,2775.6,10186.45,3.67,16.1,0
+2017,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,3258.7,10721.12,3.29,16.9,0
+2018,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,2885.6,11917.53,4.13,15.86,1
+2018,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,2591.8,9667.41,3.73,14.17,0
+2018,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,3097.3,11243.2,3.63,15.62,0
+2018,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,2561.3,7069.19,2.76,16.57,0
+2019,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,1515.1,7181.57,4.74,16.79,1
+2019,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,2378.0,8965.06,3.77,16.35,0
+2019,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,3411.9,12112.24,3.55,17.39,0
+2019,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,3932.1,12897.29,3.28,15.78,0
+2020,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,3576.7,16882.02,4.72,15.74,1
+2020,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,6933.5,29467.38,4.25,17.42,1
+2020,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,2354.7,7487.95,3.18,16.93,0
+2020,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,3004.4,8983.16,2.99,17.39,0
+2021,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,2913.7,12965.96,4.45,16.46,1
+2021,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,7045.1,26207.77,3.72,16.52,0
+2021,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,845.9,3146.75,3.72,17.51,0
+2021,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,8624.0,25095.84,2.91,17.39,0
+2022,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,1400.3,6161.32,4.4,18.33,1
+2022,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,5459.2,20581.18,3.77,17.15,0
+2022,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,1275.8,4694.94,3.68,18.03,0
+2022,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,8012.2,18908.79,2.36,19.01,0
+2023,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,3488.9,14130.04,4.05,18.52,1
+2023,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,5602.7,23699.42,4.23,18.23,1
+2023,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,2528.6,10392.55,4.11,18.3,1
+2023,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,1165.9,3614.29,3.1,19.22,0
+2024,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Irrigated,3117.2,14432.64,4.63,20.4,1
+2024,Region V (Bicol Region),Camarines Sur,Luzon,Yellow Corn,Rainfed,8920.9,33096.54,3.71,18.48,0
+2024,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Irrigated,232.3,875.77,3.77,19.48,0
+2024,Region V (Bicol Region),Camarines Sur,Luzon,White Corn,Rainfed,2874.7,8020.41,2.79,21.1,0
+2015,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,1539.5,6635.24,4.31,12.65,1
+2015,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,6242.2,22222.23,3.56,12.47,0
+2015,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,3531.4,12395.21,3.51,14.85,0
+2015,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,3919.5,11836.89,3.02,14.71,0
+2016,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,3933.1,15535.74,3.95,15.67,1
+2016,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,3977.0,14675.13,3.69,13.83,0
+2016,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,3530.0,8860.3,2.51,16.95,0
+2016,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,8922.5,17398.88,1.95,13.73,0
+2017,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,2673.6,12592.66,4.71,15.48,1
+2017,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,8092.4,32450.52,4.01,14.95,1
+2017,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,1012.7,4050.8,4.0,15.93,1
+2017,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,5884.9,21891.83,3.72,15.07,0
+2018,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,1351.3,6661.91,4.93,16.22,1
+2018,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,4683.5,17937.8,3.83,13.75,1
+2018,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,1575.9,4979.84,3.16,16.09,0
+2018,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,1474.0,4672.58,3.17,16.19,0
+2019,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,2175.4,9919.82,4.56,16.54,1
+2019,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,1624.7,6336.33,3.9,16.23,1
+2019,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,2701.3,9346.5,3.46,15.55,0
+2019,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,6969.5,19444.9,2.79,16.82,0
+2020,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,1376.5,6166.72,4.48,16.89,1
+2020,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,3083.9,14463.49,4.69,17.33,1
+2020,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,3757.9,16158.97,4.3,16.9,1
+2020,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,8378.3,26559.21,3.17,17.02,0
+2021,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,1305.7,6123.73,4.69,15.8,1
+2021,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,2493.3,9474.54,3.8,16.85,1
+2021,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,1137.9,4676.77,4.11,17.83,1
+2021,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,4344.5,14597.52,3.36,19.38,0
+2022,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,1906.6,9075.42,4.76,17.75,1
+2022,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,8251.8,34079.93,4.13,16.93,1
+2022,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,4690.9,15995.97,3.41,20.03,0
+2022,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,2753.9,8482.01,3.08,18.72,0
+2023,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,1569.1,6511.76,4.15,18.85,1
+2023,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,3418.6,11486.5,3.36,17.61,0
+2023,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,3389.7,13829.98,4.08,19.47,1
+2023,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,8218.6,25066.73,3.05,18.86,0
+2024,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Irrigated,1130.3,5708.02,5.05,18.19,1
+2024,Region V (Bicol Region),Sorsogon,Luzon,Yellow Corn,Rainfed,5917.6,26392.5,4.46,16.86,1
+2024,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Irrigated,3392.3,13060.36,3.85,20.26,1
+2024,Region V (Bicol Region),Sorsogon,Luzon,White Corn,Rainfed,8895.5,24195.76,2.72,19.79,0
+2015,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,959.4,4259.74,4.44,14.46,1
+2015,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,7507.5,30780.75,4.1,14.75,1
+2015,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,1901.6,7473.29,3.93,14.88,1
+2015,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,9570.9,30435.46,3.18,14.33,0
+2016,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,1407.6,5644.48,4.01,14.65,1
+2016,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,9320.8,30106.18,3.23,13.95,0
+2016,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,1594.9,4051.05,2.54,12.74,0
+2016,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,1586.7,3792.21,2.39,14.46,0
+2017,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,3614.8,16808.82,4.65,13.88,1
+2017,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,6709.6,27576.46,4.11,14.58,1
+2017,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,3167.4,12162.82,3.84,15.39,1
+2017,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,4998.7,16345.75,3.27,17.95,0
+2018,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,4298.3,18396.72,4.28,15.0,1
+2018,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,3535.9,14108.24,3.99,14.27,1
+2018,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,3259.9,12844.01,3.94,16.53,1
+2018,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,8005.2,26016.9,3.25,,0
+2019,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,1986.8,8940.6,4.5,16.04,1
+2019,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,4116.9,16879.29,4.1,15.34,1
+2019,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,1785.7,8982.07,5.03,18.08,1
+2019,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,2177.1,7728.7,3.55,16.28,0
+2020,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,2990.5,13935.73,4.66,15.72,1
+2020,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,1496.5,5926.14,3.96,17.64,1
+2020,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,1047.7,3646.0,3.48,17.59,0
+2020,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,5274.5,15928.99,3.02,17.77,0
+2021,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,1717.8,7884.7,4.59,18.39,1
+2021,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,6269.9,26270.88,4.19,16.55,1
+2021,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,1636.4,6054.68,3.7,18.76,0
+2021,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,2695.7,7952.32,2.95,17.04,0
+2022,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,2140.6,9311.61,4.35,17.05,1
+2022,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,7555.9,31205.87,4.13,17.75,1
+2022,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,2581.0,11795.17,4.57,19.84,1
+2022,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,5372.8,14184.19,2.64,18.31,0
+2023,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,1544.9,8079.83,5.23,17.71,1
+2023,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,9773.7,37921.96,3.88,16.69,1
+2023,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,1408.8,5536.58,3.93,19.23,1
+2023,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,8816.0,25742.72,2.92,18.71,0
+2024,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Irrigated,3487.4,17437.0,5.0,17.76,1
+2024,Region VI (Western Visayas),Iloilo,Visayas,Yellow Corn,Rainfed,2352.3,8609.42,3.66,17.6,0
+2024,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Irrigated,2298.9,9126.63,3.97,17.95,1
+2024,Region VI (Western Visayas),Iloilo,Visayas,White Corn,Rainfed,6666.8,18067.03,2.71,19.19,0
+2015,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,2050.7,7423.53,,11.37,0
+2015,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,7952.9,30061.96,3.78,13.32,0
+2015,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,1503.2,5171.01,3.44,14.97,0
+2015,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,5253.8,14605.56,2.78,13.24,0
+2016,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,3268.6,11865.02,3.63,13.79,0
+2016,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,3041.3,9306.38,3.06,14.94,0
+2016,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,2315.2,7755.92,3.35,14.56,0
+2016,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,4753.2,14782.45,3.11,14.81,0
+2017,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,1061.5,4617.52,4.35,16.28,1
+2017,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,1294.0,4425.48,3.42,14.65,0
+2017,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,4197.1,20271.99,4.83,15.41,1
+2017,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,9285.4,25534.85,2.75,,0
+2018,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,1744.7,7327.74,4.2,13.8,1
+2018,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,5114.6,19640.06,3.84,15.0,1
+2018,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,2409.2,8167.19,3.39,15.08,0
+2018,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,1462.5,4899.38,3.35,17.14,0
+2019,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,3190.8,12571.75,3.94,14.89,1
+2019,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,6054.3,20281.91,3.35,15.32,0
+2019,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,1220.6,4089.01,3.35,16.74,0
+2019,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,5994.2,13427.01,2.24,15.61,0
+2020,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,277.5,1134.97,4.09,16.78,1
+2020,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,5683.1,23869.02,4.2,17.87,1
+2020,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,1687.3,5736.82,3.4,16.79,0
+2020,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,2118.5,6058.91,2.86,18.01,0
+2021,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,455.7,1941.28,4.26,17.63,1
+2021,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,6719.4,21233.3,3.16,16.89,0
+2021,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,1770.9,6074.19,3.43,18.55,0
+2021,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,9693.9,26173.53,2.7,18.61,0
+2022,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,3654.5,16737.61,4.58,17.87,1
+2022,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,2803.6,11803.16,4.21,17.51,1
+2022,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,3221.6,12177.65,3.78,18.59,0
+2022,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,7261.4,20041.46,2.76,20.3,0
+2023,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,4726.5,20182.16,4.27,16.46,1
+2023,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,2472.7,10583.16,4.28,17.81,1
+2023,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,4173.7,17779.96,4.26,19.48,1
+2023,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,4751.4,13541.49,2.85,18.46,0
+2024,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Irrigated,3453.8,14920.42,4.32,18.54,1
+2024,Region VI (Western Visayas),Negros Occidental,Visayas,Yellow Corn,Rainfed,1965.0,6975.75,3.55,19.85,0
+2024,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Irrigated,2716.2,11462.36,4.22,20.25,1
+2024,Region VI (Western Visayas),Negros Occidental,Visayas,White Corn,Rainfed,8276.5,21684.43,2.62,20.29,0
+2015,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,2565.6,10518.96,4.1,12.62,1
+2015,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,1611.2,6912.05,4.29,14.44,1
+2015,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,1970.3,7014.27,3.56,14.99,0
+2015,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,3224.4,10640.52,3.3,14.31,0
+2016,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,1723.5,7255.94,4.21,14.89,1
+2016,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,7582.9,32606.47,4.3,13.95,1
+2016,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,2233.0,7927.15,3.55,14.51,0
+2016,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,6844.0,19779.16,2.89,15.31,0
+2017,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,4322.0,21350.68,4.94,14.42,1
+2017,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,2787.8,10175.47,3.65,13.73,0
+2017,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,679.7,2338.17,3.44,15.08,0
+2017,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,4077.6,11376.5,2.79,16.33,0
+2018,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,2505.6,12001.82,4.79,14.58,1
+2018,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,9448.3,33730.43,3.57,15.28,0
+2018,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,2193.4,8378.79,3.82,16.42,1
+2018,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,5073.4,15930.48,3.14,16.88,0
+2019,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,3176.5,13404.83,4.22,15.01,1
+2019,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,6188.3,22649.18,3.66,14.74,0
+2019,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,3092.5,11040.22,3.57,16.72,0
+2019,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,5673.0,18267.06,3.22,16.01,0
+2020,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,1280.0,5798.4,4.53,15.55,1
+2020,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,3925.7,15192.46,3.87,18.43,1
+2020,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,2448.7,10529.41,4.3,17.73,1
+2020,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,1354.8,3292.16,2.43,18.17,0
+2021,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,3533.7,16078.34,4.55,17.63,1
+2021,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,8496.3,31351.35,3.69,16.7,0
+2021,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,3891.6,14204.34,3.65,17.54,0
+2021,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,7513.8,21714.88,2.89,18.02,0
+2022,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,1759.5,7372.3,4.19,17.13,1
+2022,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,9576.1,43571.26,4.55,17.29,1
+2022,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,3370.8,14022.53,4.16,18.5,1
+2022,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,8823.8,26647.88,3.02,18.73,0
+2023,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,826.3,3280.41,3.97,18.98,1
+2023,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,3704.4,13891.5,3.75,16.54,0
+2023,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,1669.6,6027.26,3.61,18.63,0
+2023,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,6831.9,21383.85,3.13,19.41,0
+2024,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Irrigated,2123.5,9407.1,4.43,18.13,1
+2024,Region VI (Western Visayas),Capiz,Visayas,Yellow Corn,Rainfed,6263.5,28749.46,4.59,19.22,1
+2024,Region VI (Western Visayas),Capiz,Visayas,White Corn,Irrigated,1434.3,4403.3,3.07,19.33,0
+2024,Region VI (Western Visayas),Capiz,Visayas,White Corn,Rainfed,5895.7,14857.16,2.52,17.43,0
+2015,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,2704.1,9951.09,3.68,12.95,0
+2015,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,9044.6,35907.06,3.97,15.03,1
+2015,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,2509.6,8733.41,3.48,15.05,0
+2015,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,6366.5,15661.59,2.46,15.1,0
+2016,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,3283.4,12411.25,3.78,13.85,0
+2016,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,8074.1,28017.13,3.47,14.31,0
+2016,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,3796.1,10894.81,2.87,16.11,0
+2016,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,4325.7,11636.13,2.69,14.23,0
+2017,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,4101.5,18456.75,4.5,15.25,1
+2017,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,3925.2,12207.37,3.11,14.57,0
+2017,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,564.2,1833.65,3.25,14.7,0
+2017,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,4626.2,15312.72,3.31,15.5,0
+2018,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,1768.7,6491.13,3.67,14.06,0
+2018,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,1553.0,4783.24,3.08,15.15,0
+2018,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,3618.0,11867.04,3.28,15.93,0
+2018,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,6095.2,15542.76,2.55,16.38,0
+2019,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,2355.9,9282.25,3.94,15.13,1
+2019,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,3969.0,14089.95,3.55,14.28,0
+2019,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,2510.1,7680.91,3.06,17.6,0
+2019,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,3104.1,6549.65,2.11,16.28,0
+2020,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,2948.2,11704.35,3.97,17.92,1
+2020,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,6032.2,20328.51,3.37,15.6,0
+2020,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,2285.0,7243.45,3.17,16.52,0
+2020,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,3909.5,11806.69,3.02,,0
+2021,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,563.7,2277.35,4.04,15.54,1
+2021,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,1807.6,7266.55,4.02,16.81,1
+2021,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,4238.5,16826.84,3.97,17.22,1
+2021,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,5369.4,16269.28,3.03,18.9,0
+2022,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,3413.4,15804.04,4.63,18.67,1
+2022,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,2706.0,12122.88,4.48,16.82,1
+2022,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,2510.7,9314.7,3.71,18.61,0
+2022,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,4118.8,12109.27,2.94,18.98,0
+2023,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,3907.5,15004.8,3.84,17.97,1
+2023,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,3790.4,12432.51,3.28,17.67,0
+2023,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,1392.1,4454.72,3.2,18.18,0
+2023,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,7282.0,18132.18,2.49,18.73,0
+2024,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Irrigated,3198.6,13594.05,4.25,18.98,1
+2024,Region VII (Central Visayas),Bohol,Visayas,Yellow Corn,Rainfed,2827.8,9614.52,3.4,18.97,0
+2024,Region VII (Central Visayas),Bohol,Visayas,White Corn,Irrigated,1424.2,4272.6,3.0,20.36,0
+2024,Region VII (Central Visayas),Bohol,Visayas,White Corn,Rainfed,8063.6,16288.47,2.02,20.13,0
+2015,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,3345.0,15052.5,,14.32,1
+2015,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,8354.4,29658.12,3.55,,0
+2015,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,1953.7,5528.97,2.83,13.39,0
+2015,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,1757.5,5114.32,2.91,15.05,0
+2016,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,2697.1,12056.04,4.47,14.36,1
+2016,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,6996.7,24278.55,3.47,13.77,0
+2016,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,2542.0,6888.82,2.71,15.56,0
+2016,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,8982.3,23353.98,2.6,14.24,0
+2017,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,4162.4,16774.47,4.03,14.98,1
+2017,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,5949.9,21062.65,3.54,13.4,0
+2017,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,3025.9,10348.58,3.42,15.56,0
+2017,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,2096.6,7317.13,3.49,16.16,0
+2018,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,700.4,2535.45,3.62,14.46,0
+2018,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,6181.3,20398.29,3.3,14.44,0
+2018,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,1783.7,7116.96,3.99,15.98,1
+2018,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,4827.8,13855.79,2.87,16.41,0
+2019,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,1744.6,7257.54,4.16,15.49,1
+2019,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,6698.4,24985.03,3.73,17.08,0
+2019,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,3060.0,12943.8,4.23,16.59,1
+2019,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,8030.4,23207.86,2.89,17.27,0
+2020,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,3706.5,16530.99,4.46,15.6,1
+2020,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,9620.2,38769.41,4.03,16.44,1
+2020,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,991.3,3291.12,3.32,17.53,0
+2020,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,2368.3,6868.07,2.9,17.09,0
+2021,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,3976.4,19126.48,4.81,16.98,1
+2021,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,7984.8,29863.15,3.74,18.82,0
+2021,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,927.5,2977.28,3.21,16.66,0
+2021,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,692.1,2097.06,3.03,18.15,0
+2022,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,3057.0,13787.07,4.51,17.52,1
+2022,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,2665.5,7703.3,2.89,15.14,0
+2022,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,2742.7,9434.89,3.44,18.05,0
+2022,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,3817.1,12176.55,3.19,19.25,0
+2023,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,3963.5,14783.86,3.73,17.96,0
+2023,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,7030.6,17576.5,2.5,17.69,0
+2023,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,1807.5,6272.02,3.47,20.0,0
+2023,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,4084.2,11272.39,2.76,18.97,0
+2024,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Irrigated,3612.9,17450.31,4.83,18.38,1
+2024,Region VII (Central Visayas),Cebu,Visayas,Yellow Corn,Rainfed,3475.7,11400.3,3.28,16.79,0
+2024,Region VII (Central Visayas),Cebu,Visayas,White Corn,Irrigated,689.5,2861.42,4.15,20.38,1
+2024,Region VII (Central Visayas),Cebu,Visayas,White Corn,Rainfed,7722.2,21390.49,2.77,19.83,0
+2015,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,979.6,4173.1,4.26,12.48,1
+2015,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,6101.2,19584.85,3.21,14.08,0
+2015,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,2573.4,6742.31,2.62,13.74,0
+2015,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,1930.7,3706.94,1.92,14.13,0
+2016,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,998.2,3992.8,4.0,13.7,1
+2016,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,7141.8,23710.78,3.32,14.45,0
+2016,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,1311.9,4053.77,3.09,15.6,0
+2016,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,5641.9,14781.78,2.62,15.98,0
+2017,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,2424.8,10305.4,4.25,15.42,1
+2017,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,1479.0,5575.83,3.77,16.04,0
+2017,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,3512.0,13415.84,3.82,15.97,1
+2017,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,4750.0,14297.5,3.01,16.87,0
+2018,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,670.5,3003.84,4.48,15.44,1
+2018,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,5340.7,18852.67,3.53,14.36,0
+2018,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,1961.8,5277.24,2.69,16.0,0
+2018,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,3073.1,8328.1,2.71,15.68,0
+2019,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,2071.2,8823.31,4.26,16.62,1
+2019,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,3154.8,11010.25,3.49,16.16,0
+2019,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,870.1,2793.02,3.21,17.67,0
+2019,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,1939.8,4694.32,2.42,17.31,0
+2020,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,2744.7,11280.72,4.11,16.1,1
+2020,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,2598.1,8599.71,3.31,17.27,0
+2020,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,1824.6,7499.11,4.11,17.57,1
+2020,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,8793.4,20048.95,2.28,17.72,0
+2021,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,1336.9,5641.72,4.22,16.35,1
+2021,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,4709.2,17847.87,3.79,18.47,1
+2021,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,1664.4,6091.7,3.66,16.9,0
+2021,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,1746.9,5956.93,3.41,17.61,0
+2022,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,3364.8,13492.85,4.01,18.44,1
+2022,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,2671.1,8627.65,3.23,18.07,0
+2022,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,2515.7,8955.89,3.56,18.94,0
+2022,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,4102.9,13744.71,3.35,18.47,0
+2023,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,3497.8,15949.97,4.56,18.46,1
+2023,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,4721.3,17374.38,3.68,17.68,0
+2023,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,3775.4,12911.87,3.42,19.56,0
+2023,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,5204.6,13896.28,2.67,18.61,0
+2024,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Irrigated,3289.9,14672.95,4.46,19.54,1
+2024,Region VIII (Eastern Visayas),Leyte,Visayas,Yellow Corn,Rainfed,3352.4,11934.54,3.56,18.65,0
+2024,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Irrigated,2661.5,10725.84,4.03,19.05,1
+2024,Region VIII (Eastern Visayas),Leyte,Visayas,White Corn,Rainfed,7439.0,21275.54,2.86,19.27,0
+2015,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,2841.2,11052.27,3.89,13.84,1
+2015,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,9992.0,32873.68,3.29,13.2,0
+2015,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,3357.4,11851.62,3.53,14.84,0
+2015,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,8379.9,19189.97,2.29,15.58,0
+2016,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,2177.4,9732.98,4.47,14.67,1
+2016,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,5957.3,24246.21,4.07,13.43,1
+2016,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,375.1,1492.9,3.98,14.74,1
+2016,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,5007.0,11165.61,2.23,16.11,0
+2017,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,1494.5,6516.02,4.36,16.05,1
+2017,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,3033.7,10617.95,3.5,15.93,0
+2017,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,3274.1,14013.15,4.28,14.25,1
+2017,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,3802.1,12356.82,3.25,15.24,0
+2018,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,3921.7,17490.78,4.46,14.51,1
+2018,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,5310.3,17736.4,3.34,15.97,0
+2018,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,3953.5,14311.67,3.62,15.63,0
+2018,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,8150.1,17604.22,2.16,15.79,0
+2019,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,2040.8,7816.26,3.83,15.98,1
+2019,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,5748.1,17531.71,3.05,15.74,0
+2019,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,3062.3,12004.22,3.92,16.21,1
+2019,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,5912.6,14190.24,2.4,17.88,0
+2020,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,2441.8,11305.53,4.63,15.85,1
+2020,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,7739.3,26545.8,3.43,15.62,0
+2020,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,3499.2,10462.61,2.99,16.96,0
+2020,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,7662.6,21455.28,2.8,17.02,0
+2021,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,885.4,3523.89,3.98,18.16,1
+2021,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,4983.1,16693.39,3.35,17.06,0
+2021,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,749.0,2688.91,3.59,17.89,0
+2021,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,5217.2,13460.38,2.58,18.68,0
+2022,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,3939.8,17256.32,,17.54,1
+2022,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,3471.0,12460.89,3.59,17.26,0
+2022,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,3304.8,12987.86,3.93,20.08,1
+2022,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,6429.6,18903.02,2.94,19.0,0
+2023,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,1824.5,8137.27,4.46,17.55,1
+2023,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,8531.5,29604.3,3.47,17.6,0
+2023,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,2777.6,10971.52,3.95,20.13,1
+2023,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,1855.4,5083.8,2.74,18.87,0
+2024,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Irrigated,1615.6,7237.89,4.48,17.56,1
+2024,Region VIII (Eastern Visayas),Samar,Visayas,Yellow Corn,Rainfed,6833.2,22754.56,3.33,18.14,0
+2024,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Irrigated,4275.7,10817.52,2.53,20.68,0
+2024,Region VIII (Eastern Visayas),Samar,Visayas,White Corn,Rainfed,1487.0,4282.56,2.88,19.47,0
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,3680.0,18252.8,4.96,13.56,1
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,5481.0,22252.86,4.06,13.45,1
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,2417.8,9622.84,3.98,15.35,1
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,4516.4,15626.74,3.46,14.02,0
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,3311.7,16525.38,4.99,15.16,1
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,3918.5,14537.64,3.71,13.13,0
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,3603.2,18340.29,5.09,14.81,1
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,3856.2,12571.21,3.26,12.48,0
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,1185.9,4945.2,4.17,14.14,1
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,5155.5,23869.96,4.63,14.05,1
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,2209.5,10053.22,4.55,16.0,1
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,6970.6,22515.04,3.23,16.98,0
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,3124.8,16155.22,5.17,15.2,1
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,1861.4,9437.3,5.07,14.49,1
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,1982.7,7573.91,3.82,17.36,1
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,5940.8,16337.2,2.75,15.3,0
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,1635.1,9172.91,5.61,14.01,1
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,2826.3,12718.35,4.5,16.03,1
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,3092.0,12677.2,4.1,18.11,1
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,1577.9,5317.52,3.37,17.2,0
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,2082.0,10826.4,5.2,15.44,1
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,6219.3,27986.85,4.5,15.23,1
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,3565.5,14689.86,4.12,16.71,1
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,9334.9,34259.08,3.67,17.05,0
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,408.9,2056.77,5.03,16.79,1
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,8082.7,34755.61,4.3,18.04,1
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,3549.7,12139.97,3.42,17.14,0
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,7432.6,25196.51,3.39,18.61,0
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,3405.1,17366.01,5.1,18.16,1
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,7004.9,29910.92,4.27,17.56,1
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,1312.1,5117.19,3.9,18.79,1
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,9056.7,22007.78,2.43,19.02,0
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,168.2,830.91,4.94,17.17,1
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,5036.6,21556.65,4.28,17.21,1
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,2047.1,8863.94,4.33,,1
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,3647.6,13058.41,3.58,19.39,0
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Irrigated,3727.2,17965.1,4.82,19.17,1
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,Yellow Corn,Rainfed,1794.6,8398.73,4.68,18.19,1
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Irrigated,1625.6,6388.61,3.93,20.96,1
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Norte,Mindanao,White Corn,Rainfed,1788.3,7278.38,4.07,20.2,1
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,3937.5,16380.0,4.16,12.12,1
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,3104.0,10988.16,3.54,12.89,0
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,1780.4,5234.38,2.94,14.51,0
+2015,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,2749.1,8082.35,2.94,13.93,0
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,2028.4,7951.33,3.92,14.83,1
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,5450.9,19132.66,3.51,13.41,0
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,761.0,2990.73,3.93,15.23,1
+2016,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,4392.2,9838.53,2.24,15.99,0
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,347.3,1569.8,4.52,13.96,1
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,1919.3,7024.64,3.66,14.68,0
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,1216.1,4754.95,,15.8,1
+2017,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,7592.7,19665.09,2.59,15.46,0
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,982.5,3979.12,4.05,15.69,1
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,5889.7,21085.13,3.58,14.23,0
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,1537.7,5243.56,3.41,16.44,0
+2018,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,4304.9,13474.34,3.13,17.0,0
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,3134.5,13823.14,4.41,15.08,1
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,3378.1,11823.35,3.5,15.69,0
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,2708.5,10536.06,3.89,16.76,1
+2019,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,8845.7,27775.5,3.14,16.86,0
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,417.4,1991.0,4.77,15.52,1
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,8907.6,27969.86,3.14,15.43,0
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,3747.5,13978.18,3.73,16.77,0
+2020,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,4658.3,10807.26,2.32,17.88,0
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,2200.5,10166.31,4.62,17.7,1
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,9218.7,36229.49,3.93,15.97,1
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,4684.2,17753.12,3.79,17.26,1
+2021,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,8731.7,24012.18,2.75,18.44,0
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,3704.9,18376.3,4.96,16.95,1
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,2575.2,10738.58,4.17,16.97,1
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,2534.3,8794.02,3.47,,0
+2022,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,8805.9,26769.94,3.04,18.19,0
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,2593.3,10839.99,4.18,18.16,1
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,2389.0,10320.48,4.32,18.54,1
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,3534.5,13042.3,3.69,20.55,0
+2023,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,3136.5,11950.06,3.81,19.05,1
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Irrigated,2300.1,10603.46,4.61,18.89,1
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,Yellow Corn,Rainfed,5239.1,17498.59,3.34,17.63,0
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Irrigated,1898.1,6947.05,3.66,18.41,0
+2024,Region IX (Zamboanga Peninsula),Zamboanga del Sur,Mindanao,White Corn,Rainfed,7562.5,25863.75,3.42,19.68,0
+2015,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,5942.9,29357.93,4.94,13.97,1
+2015,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,27979.1,109957.86,3.93,,1
+2015,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,8525.3,31884.62,3.74,15.53,0
+2015,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,16916.4,55993.28,3.31,14.49,0
+2016,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,5695.7,29275.9,5.14,15.37,1
+2016,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,7876.5,34341.54,4.36,15.56,1
+2016,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,4456.8,17916.34,4.02,16.81,1
+2016,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,10277.2,36175.74,3.52,15.49,0
+2017,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,8628.1,44866.12,5.2,15.3,1
+2017,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,23326.4,104035.74,4.46,13.71,1
+2017,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,13971.7,55188.22,3.95,15.7,1
+2017,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,11114.2,37677.14,3.39,14.72,0
+2018,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,6961.4,33345.11,4.79,13.77,1
+2018,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,24104.6,94007.94,3.9,14.7,1
+2018,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,6254.6,28270.79,4.52,16.65,1
+2018,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,16438.1,68546.88,4.17,16.02,1
+2019,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,2821.1,12666.74,4.49,15.9,1
+2019,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,10317.1,38070.1,3.69,15.14,0
+2019,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,9351.6,37967.5,4.06,17.84,1
+2019,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,6767.1,21181.02,3.13,17.56,0
+2020,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,10267.2,59857.78,5.83,,1
+2020,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,8234.6,30879.75,3.75,17.03,0
+2020,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,2639.8,11034.36,4.18,17.19,1
+2020,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,25728.9,93910.48,3.65,17.78,0
+2021,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,8250.1,44715.54,5.42,17.1,1
+2021,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,8103.4,30063.61,3.71,16.97,0
+2021,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,10458.9,48110.94,4.6,17.24,1
+2021,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,6404.7,20302.9,,19.3,0
+2022,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,1873.2,9085.02,4.85,17.49,1
+2022,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,32406.6,160088.6,4.94,16.5,1
+2022,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,10990.9,48689.69,4.43,19.1,1
+2022,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,25389.5,76422.39,3.01,19.24,0
+2023,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,5013.2,25667.58,5.12,18.6,1
+2023,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,21654.7,87484.99,4.04,16.89,1
+2023,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,8516.2,32531.88,3.82,19.36,1
+2023,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,29856.4,105691.66,3.54,18.28,0
+2024,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Irrigated,11558.9,63227.18,5.47,19.8,1
+2024,Region X (Northern Mindanao),Bukidnon,Mindanao,Yellow Corn,Rainfed,24384.1,95585.67,3.92,18.1,1
+2024,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Irrigated,6152.2,23624.45,3.84,19.69,1
+2024,Region X (Northern Mindanao),Bukidnon,Mindanao,White Corn,Rainfed,7511.5,23886.57,3.18,19.43,0
+2015,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,3879.1,17611.11,4.54,12.83,1
+2015,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,2759.7,11535.55,4.18,13.8,1
+2015,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,3828.3,12097.43,3.16,14.71,0
+2015,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,9055.0,26078.4,2.88,15.59,0
+2016,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,1006.0,4265.44,4.24,14.93,1
+2016,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,1316.9,4951.54,3.76,14.14,0
+2016,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,1030.4,3874.3,3.76,15.22,0
+2016,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,3990.6,12131.42,3.04,14.9,0
+2017,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,1490.4,6930.36,4.65,13.25,1
+2017,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,6124.6,23824.69,3.89,14.15,1
+2017,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,1593.0,6324.21,3.97,14.83,1
+2017,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,8870.2,23772.14,2.68,14.95,0
+2018,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,1292.9,5417.25,4.19,14.79,1
+2018,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,2639.7,12037.03,4.56,16.83,1
+2018,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,1234.5,5258.97,4.26,16.91,1
+2018,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,9388.8,29762.5,3.17,16.8,0
+2019,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,4593.3,18097.6,3.94,16.09,1
+2019,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,3853.9,15646.83,4.06,15.2,1
+2019,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,3702.5,13884.38,3.75,16.41,0
+2019,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,1035.6,2775.41,2.68,17.74,0
+2020,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,3747.0,16599.21,4.43,15.01,1
+2020,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,2215.7,9084.37,4.1,16.98,1
+2020,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,515.4,1937.9,3.76,17.97,0
+2020,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,4451.0,13531.04,3.04,17.02,0
+2021,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,4240.6,20524.5,4.84,16.36,1
+2021,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,7014.1,27425.13,3.91,17.41,1
+2021,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,2475.7,9779.02,3.95,18.54,1
+2021,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,6489.6,20182.66,3.11,19.03,0
+2022,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,485.4,2232.84,4.6,16.91,1
+2022,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,7085.5,31247.06,4.41,17.03,1
+2022,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,2101.0,7122.39,3.39,18.75,0
+2022,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,5457.0,17080.41,3.13,17.37,0
+2023,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,1237.2,5678.75,4.59,16.7,1
+2023,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,7885.5,29176.35,3.7,17.69,0
+2023,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,1954.3,6664.16,3.41,21.17,0
+2023,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,8371.5,27123.66,3.24,18.48,0
+2024,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Irrigated,2052.4,9071.61,4.42,17.91,1
+2024,Region X (Northern Mindanao),Misamis Oriental,Mindanao,Yellow Corn,Rainfed,1699.3,6083.49,3.58,19.9,0
+2024,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Irrigated,854.2,3109.29,3.64,20.51,0
+2024,Region X (Northern Mindanao),Misamis Oriental,Mindanao,White Corn,Rainfed,2352.9,7788.1,3.31,19.23,0
+2015,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,3281.4,14142.83,4.31,11.97,1
+2015,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,3074.7,9285.59,3.02,15.21,0
+2015,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,2600.7,8946.41,3.44,14.91,0
+2015,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,7574.6,25829.39,3.41,,0
+2016,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,3841.6,15020.66,3.91,12.8,1
+2016,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,8863.4,29692.39,3.35,14.66,0
+2016,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,2038.2,5768.11,2.83,15.29,0
+2016,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,8318.6,22959.34,2.76,14.66,0
+2017,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,2849.7,12766.66,4.48,13.9,1
+2017,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,2689.5,11242.11,4.18,13.94,1
+2017,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,2999.9,7259.76,2.42,17.07,0
+2017,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,3936.1,11414.69,2.9,15.62,0
+2018,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,3397.0,13621.97,4.01,14.76,1
+2018,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,5760.5,19124.86,3.32,15.69,0
+2018,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,231.9,818.61,3.53,15.61,0
+2018,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,8151.7,20053.18,2.46,15.36,0
+2019,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,3098.9,12798.46,4.13,15.81,1
+2019,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,8224.0,28208.32,3.43,15.54,0
+2019,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,1495.9,6267.82,4.19,15.89,1
+2019,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,8059.4,25870.67,3.21,17.6,0
+2020,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,3540.6,15684.86,4.43,16.16,1
+2020,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,5160.7,18733.34,3.63,16.43,0
+2020,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,3805.5,13205.08,3.47,16.8,0
+2020,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,8873.2,24933.69,2.81,17.56,0
+2021,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,3021.8,12540.47,4.15,17.14,1
+2021,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,4778.5,18301.66,3.83,16.56,1
+2021,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,3320.8,11423.55,3.44,17.62,0
+2021,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,6047.0,18927.11,3.13,17.87,0
+2022,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,2511.1,10873.06,4.33,17.81,1
+2022,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,2169.3,9241.22,4.26,18.37,1
+2022,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,2831.2,10475.44,3.7,18.01,0
+2022,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,2175.3,5960.32,2.74,18.72,0
+2023,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,3298.4,14414.01,4.37,17.95,1
+2023,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,2524.0,8859.24,3.51,,0
+2023,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,4073.6,14298.34,3.51,20.55,0
+2023,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,8183.2,21685.48,2.65,18.89,0
+2024,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Irrigated,779.9,3158.6,4.05,18.42,1
+2024,Region XI (Davao Region),Davao del Norte,Mindanao,Yellow Corn,Rainfed,8620.6,32327.25,3.75,18.3,0
+2024,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Irrigated,1107.5,3477.55,3.14,19.81,0
+2024,Region XI (Davao Region),Davao del Norte,Mindanao,White Corn,Rainfed,4009.3,10744.92,2.68,18.88,0
+2015,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,2852.4,11751.89,4.12,12.9,1
+2015,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,8562.3,27313.74,3.19,14.53,0
+2015,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,1478.3,4627.08,3.13,14.34,0
+2015,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,2544.6,5827.13,2.29,16.88,0
+2016,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,3543.8,14777.65,4.17,12.63,1
+2016,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,2090.7,7526.52,3.6,13.79,0
+2016,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,510.2,1826.52,3.58,13.72,0
+2016,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,2740.1,6631.04,2.42,16.29,0
+2017,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,369.0,1571.94,4.26,14.74,1
+2017,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,9014.4,31189.82,3.46,14.07,0
+2017,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,2373.9,8142.48,3.43,16.39,0
+2017,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,9108.9,24594.03,2.7,16.09,0
+2018,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,3578.7,14958.97,4.18,15.29,1
+2018,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,1815.9,7154.65,3.94,16.98,1
+2018,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,4164.8,12785.94,3.07,15.86,0
+2018,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,7110.5,19909.4,2.8,16.23,0
+2019,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,3152.7,11507.36,3.65,16.03,0
+2019,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,4504.6,13288.57,2.95,15.5,0
+2019,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,1746.8,4629.02,2.65,16.65,0
+2019,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,6907.0,19339.6,2.8,17.65,0
+2020,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,2525.4,11111.76,4.4,16.36,1
+2020,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,6130.7,20844.38,3.4,16.06,0
+2020,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,2633.0,9584.12,3.64,18.63,0
+2020,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,4342.0,13677.3,3.15,16.79,0
+2021,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,755.5,3520.63,4.66,16.8,1
+2021,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,3873.0,14175.18,3.66,16.29,0
+2021,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,1887.4,7190.99,3.81,18.17,1
+2021,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,4539.0,13843.95,3.05,17.27,0
+2022,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,4033.7,18151.65,4.5,16.77,1
+2022,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,8644.1,38379.8,4.44,16.86,1
+2022,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,3082.1,10047.65,3.26,17.62,0
+2022,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,6933.7,17472.92,2.52,18.08,0
+2023,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,2404.0,10721.84,4.46,17.81,1
+2023,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,4792.1,17970.38,3.75,17.89,0
+2023,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,1502.5,6160.25,4.1,19.5,1
+2023,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,8426.1,24772.73,2.94,20.19,0
+2024,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Irrigated,1716.3,7586.05,4.42,17.85,1
+2024,Region XI (Davao Region),Davao del Sur,Mindanao,Yellow Corn,Rainfed,2307.4,8214.34,3.56,18.29,0
+2024,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Irrigated,817.4,2484.9,3.04,20.22,0
+2024,Region XI (Davao Region),Davao del Sur,Mindanao,White Corn,Rainfed,1584.0,3453.12,2.18,20.36,0
+2015,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,4108.9,18859.85,4.59,14.04,1
+2015,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,31625.3,114799.84,3.63,13.83,0
+2015,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,5106.9,16801.7,3.29,14.82,0
+2015,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,8398.5,26455.28,3.15,14.24,0
+2016,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,5178.7,22164.84,4.28,14.86,1
+2016,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,8961.5,35577.16,3.97,14.34,1
+2016,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,14632.4,51067.08,3.49,14.67,0
+2016,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,28328.3,84984.9,3.0,15.52,0
+2017,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,12736.0,57566.72,4.52,15.3,1
+2017,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,31338.6,132562.28,4.23,13.06,1
+2017,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,13662.7,59296.12,4.34,15.75,1
+2017,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,20518.4,79406.21,3.87,15.0,1
+2018,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,11986.9,54300.66,4.53,15.16,1
+2018,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,33060.2,133893.81,4.05,14.38,1
+2018,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,3074.6,13313.02,4.33,16.11,1
+2018,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,12135.8,34344.31,2.83,16.89,0
+2019,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,7003.3,28363.36,4.05,16.42,1
+2019,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,27495.1,104206.43,3.79,18.39,1
+2019,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,4623.3,18077.1,3.91,17.55,1
+2019,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,21656.2,72115.15,3.33,15.94,0
+2020,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,5277.9,26864.51,5.09,16.26,1
+2020,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,11413.9,48737.35,4.27,16.54,1
+2020,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,11955.3,50092.71,4.19,17.65,1
+2020,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,31579.5,122212.66,3.87,17.68,1
+2021,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,10916.1,57964.49,5.31,15.47,1
+2021,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,5934.2,24211.54,4.08,17.32,1
+2021,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,13232.9,55445.85,4.19,17.92,1
+2021,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,14084.4,48591.18,3.45,17.53,0
+2022,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,3863.2,19934.11,5.16,17.01,1
+2022,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,27297.7,122020.72,4.47,17.36,1
+2022,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,11569.9,48940.68,4.23,18.86,1
+2022,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,29392.0,99344.96,3.38,18.33,0
+2023,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,5271.0,25248.09,4.79,18.27,1
+2023,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,32370.1,141133.64,4.36,16.97,1
+2023,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,9743.3,39265.5,4.03,18.79,1
+2023,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,29939.7,79040.81,2.64,18.33,0
+2024,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Irrigated,14097.1,75278.51,5.34,18.54,1
+2024,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,Yellow Corn,Rainfed,26615.4,101404.67,3.81,18.69,1
+2024,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Irrigated,4591.1,20522.22,4.47,19.27,1
+2024,Region XII (SOCCSKSARGEN),North Cotabato,Mindanao,White Corn,Rainfed,6756.2,17498.56,2.59,18.92,0
+2015,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,12289.1,62551.52,5.09,13.55,1
+2015,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,26395.8,117461.31,4.45,14.57,1
+2015,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,11849.7,45028.86,3.8,13.92,1
+2015,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,29262.2,105636.54,3.61,15.35,0
+2016,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,14178.9,68625.88,4.84,13.39,1
+2016,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,8504.2,33676.63,3.96,12.98,1
+2016,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,15055.0,63833.2,4.24,15.45,1
+2016,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,8558.1,30210.09,3.53,14.47,0
+2017,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,13102.8,67610.45,5.16,13.57,1
+2017,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,23983.3,101209.53,4.22,14.62,1
+2017,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,8325.6,35300.54,4.24,14.69,1
+2017,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,10833.8,37918.3,3.5,15.15,0
+2018,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,10639.8,56816.53,5.34,15.15,1
+2018,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,28837.6,107564.25,3.73,16.21,0
+2018,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,13184.7,52738.8,4.0,17.52,1
+2018,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,20949.9,77514.63,3.7,15.99,0
+2019,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,12655.6,64290.45,5.08,14.7,1
+2019,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,6601.0,28186.27,4.27,16.4,1
+2019,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,3469.3,11830.31,3.41,15.96,0
+2019,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,26719.1,87638.65,3.28,17.97,0
+2020,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,5939.2,31002.62,5.22,17.92,1
+2020,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,28001.0,144205.15,5.15,17.49,1
+2020,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,5073.4,24605.99,4.85,16.54,1
+2020,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,23826.2,84106.49,3.53,18.04,0
+2021,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,3146.2,14472.52,4.6,16.5,1
+2021,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,6037.1,28193.26,4.67,17.35,1
+2021,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,12706.1,57177.45,4.5,17.0,1
+2021,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,16268.7,61658.37,3.79,18.54,1
+2022,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,11621.2,63684.18,5.48,17.17,1
+2022,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,30025.3,134513.34,4.48,17.17,1
+2022,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,13365.1,65355.34,4.89,17.61,1
+2022,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,30041.9,120768.44,4.02,18.28,1
+2023,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,3335.3,18510.92,5.55,17.47,1
+2023,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,22172.6,108424.01,4.89,17.19,1
+2023,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,11001.1,43454.34,3.95,18.32,1
+2023,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,4349.1,15917.71,3.66,19.83,0
+2024,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Irrigated,9660.6,50041.91,5.18,18.25,1
+2024,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,Yellow Corn,Rainfed,11007.5,47552.4,4.32,18.71,1
+2024,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Irrigated,13438.8,56308.57,4.19,19.17,1
+2024,Region XII (SOCCSKSARGEN),South Cotabato,Mindanao,White Corn,Rainfed,18307.3,66089.35,3.61,20.81,0
+2015,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,1049.2,4585.0,4.37,13.13,1
+2015,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,9327.4,34791.2,3.73,13.33,0
+2015,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,3548.5,11035.84,3.11,13.92,0
+2015,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,4167.6,14294.87,3.43,15.52,0
+2016,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,2326.0,9071.4,3.9,15.12,1
+2016,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,8704.2,32292.58,3.71,14.0,0
+2016,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,3416.7,11206.78,3.28,15.21,0
+2016,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,3611.6,11232.08,3.11,14.81,0
+2017,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,3618.3,15631.06,4.32,16.07,1
+2017,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,7493.2,28698.96,3.83,14.52,1
+2017,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,2911.5,10772.55,3.7,16.49,0
+2017,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,7897.3,27719.52,3.51,15.01,0
+2018,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,2607.8,11761.18,4.51,16.51,1
+2018,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,5233.6,18631.62,3.56,15.99,0
+2018,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,1559.3,6361.94,4.08,16.62,1
+2018,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,4429.1,8858.2,2.0,15.81,0
+2019,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,2595.6,11524.46,4.44,13.91,1
+2019,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,6305.7,21502.44,3.41,15.67,0
+2019,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,3482.0,12152.18,3.49,17.2,0
+2019,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,3721.3,10270.79,2.76,15.47,0
+2020,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,1485.8,6255.22,4.21,17.15,1
+2020,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,7542.9,24816.14,3.29,15.55,0
+2020,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,1905.6,8613.31,4.52,18.26,1
+2020,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,7914.8,26039.69,3.29,16.73,0
+2021,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,2685.9,13429.5,5.0,17.07,1
+2021,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,1448.8,4781.04,3.3,,0
+2021,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,4005.7,14660.86,3.66,17.63,0
+2021,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,8544.4,30418.06,3.56,18.22,0
+2022,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,2487.0,10818.45,4.35,17.3,1
+2022,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,2852.9,11525.72,4.04,17.46,1
+2022,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,3830.6,15437.32,4.03,18.35,1
+2022,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,2247.2,4988.78,2.22,17.92,0
+2023,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,3668.5,16838.42,4.59,17.25,1
+2023,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,2911.5,13596.7,4.67,19.29,1
+2023,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,1580.8,6576.13,4.16,19.82,1
+2023,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,7134.7,19620.42,2.75,,0
+2024,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Irrigated,3105.2,12327.64,3.97,18.66,1
+2024,CAR (Cordillera Administrative Region),Benguet,Luzon,Yellow Corn,Rainfed,5018.8,17615.99,3.51,20.08,0
+2024,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Irrigated,3315.4,12963.21,3.91,19.7,1
+2024,CAR (Cordillera Administrative Region),Benguet,Luzon,White Corn,Rainfed,2009.4,6068.39,3.02,19.64,0
+2015,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,2402.9,10764.99,4.48,14.11,1
+2015,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,6016.6,23404.57,3.89,13.61,1
+2015,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,1813.4,5349.53,2.95,15.38,0
+2015,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,4217.6,10923.58,2.59,13.81,0
+2016,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,2925.7,10591.03,3.62,15.36,0
+2016,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,7359.6,27230.52,3.7,14.95,0
+2016,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,249.0,981.06,3.94,16.57,1
+2016,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,9248.6,21456.75,2.32,15.54,0
+2017,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,2525.5,11743.58,4.65,13.58,1
+2017,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,6557.2,24589.5,3.75,13.4,0
+2017,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,4558.7,14268.73,3.13,15.34,0
+2017,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,8684.6,27269.64,3.14,16.59,0
+2018,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,3870.5,17804.3,4.6,16.09,1
+2018,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,3777.6,12541.63,3.32,14.99,0
+2018,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,1316.0,4763.92,3.62,16.91,0
+2018,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,8703.8,34467.05,3.96,17.22,1
+2019,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,2690.1,11621.23,4.32,15.23,1
+2019,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,7582.5,34803.67,4.59,15.3,1
+2019,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,2960.8,9770.64,3.3,17.49,0
+2019,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,2235.6,7466.9,3.34,17.04,0
+2020,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,2477.8,10381.98,4.19,17.06,1
+2020,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,3820.3,20094.78,5.26,15.57,1
+2020,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,1684.0,7510.64,4.46,16.9,1
+2020,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,7439.1,22838.04,3.07,17.3,0
+2021,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,3710.0,16546.6,4.46,17.12,1
+2021,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,3549.2,13451.47,3.79,17.25,1
+2021,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,3898.0,12785.44,3.28,19.09,0
+2021,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,3891.9,14633.54,3.76,18.37,0
+2022,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,1512.6,6186.53,4.09,17.34,1
+2022,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,1724.9,6571.87,3.81,18.38,1
+2022,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,1476.4,6510.92,4.41,19.81,1
+2022,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,7750.3,23250.9,3.0,18.7,0
+2023,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,4256.9,18560.08,4.36,17.35,1
+2023,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,1819.1,6221.32,3.42,17.5,0
+2023,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,1178.6,4337.25,3.68,18.64,0
+2023,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,4865.8,13234.98,2.72,19.57,0
+2024,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Irrigated,2821.1,14359.4,5.09,18.53,1
+2024,CAR (Cordillera Administrative Region),Ifugao,Luzon,Yellow Corn,Rainfed,7596.7,27044.25,3.56,16.88,0
+2024,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Irrigated,4276.2,17275.85,4.04,18.6,1
+2024,CAR (Cordillera Administrative Region),Ifugao,Luzon,White Corn,Rainfed,3397.8,10159.42,2.99,18.97,0
