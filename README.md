@@ -1,10 +1,13 @@
-# PC25 Milestone 3 — Group 4
+# PC25 Milestone 3 
+
 **Reproducible R Pipeline, Technical Report, and Interactive Dashboard on Philippine Provincial Corn Yield, Agroclimatology, and Yellow Corn Retail Price Dynamics (2015–2026)**
 
 ---
 
 ## Project Overview
+
 This repository contains the complete, reproducible analytical workflow and final deliverables for **PC25 Milestone 3 (Group 4)**. Using provincial agricultural production records, supplementary climate indicators, monthly retail price series, and an independent validation dataset, the study evaluates:
+
 1. **Irrigation Advantage & Ecosystem Disparities:** Yield differentials between irrigated and rainfed corn production systems across Philippine provinces (analysis of covariance and group comparisons).
 2. **Agroclimatic Drivers:** Relationships between provincial corn yield, rainfall/temperature anomalies, and farm-level inputs.
 3. **Retail Price Forecasting:** Time-series modeling and validation of yellow corn retail price dynamics.
